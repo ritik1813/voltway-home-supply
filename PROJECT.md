@@ -77,6 +77,8 @@ A plain, genuine local-business page — not a startup landing page. Copy stays 
 - [x] Google Search Console property `https://www.jpprosupply.com/` verified by HTML file and `sitemap.xml` submitted; Bing Webmaster Tools set up (owner, 2026-10-19).
 - [x] Postal code 122003 confirmed by owner (2026-10-19). No Google Business Profile exists yet; create one, then add its URL to `sameAs`.
 - [x] Search Console connected to Claude Code (local `mcp-search-console` 0.4.2 with a read-only service account on `sc-domain:jpprosupply.com`, 2026-11-13), so rankings, indexing and crawl dates can be read directly. The Links (backlinks) report is not exposed by the API; it is only on the Search Console website.
+- [x] Google Analytics 4 (Measurement ID `G-JYFCJ15VR8`, property 563559510) and Microsoft Clarity (project `zpcxypkvu4`) IDs set in `business.analytics`, so the lead events now reach both (2026-12-07). Claude Code has no GA connection; Search Console is the only Google data it can read.
+- [ ] Owner, in GA4 Admin: mark `contact_whatsapp`, `contact_call` and `quote_form_submit` as key events, and link the property to Search Console.
 - [ ] Keep adding blog posts (target 2 to 4 per month; 15 published as of 2026-11-15) and area pages for new NCR pockets. Search Console shows brand-comparison posts ("X vs Y vs Z, which is better") draw the most impressions, so favour that format; five were added on 2026-11-15.
 - [ ] Owner to review the switch range tiers and relative brand price order in the 2026-11-15 comparison posts against current price lists.
 
