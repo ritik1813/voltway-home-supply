@@ -13,10 +13,16 @@ const nav = [
   ['/blog/', 'Blog'],
 ];
 
-// Script tags for the lead-tracking layer; used by the generated pages and injected into the home page at build time.
+// Script tags for Vercel Web Analytics and the lead-tracking layer; used by the generated pages
+// and injected into the home page at build time, so every page has them in its HTML.
 export function trackingTags() {
   const cfg = { ga4: business.analytics.ga4Id || '', clarity: business.analytics.clarityId || '' };
-  return `<script>window.JP_TRACK=${JSON.stringify(cfg)};</script>\n<script defer src="/static/track.js"></script>`;
+  return [
+    '<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>',
+    '<script defer src="/_vercel/insights/script.js"></script>',
+    `<script>window.JP_TRACK=${JSON.stringify(cfg)};</script>`,
+    '<script defer src="/static/track.js"></script>',
+  ].join('\n');
 }
 
 export function ctaBand(context) {
@@ -117,8 +123,6 @@ ${modifiedTime ? `<meta property="article:modified_time" content="${modifiedTime
 <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/pages.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
-<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-<script defer src="/_vercel/insights/script.js"></script>
 ${trackingTags()}
 </head>
 <body>

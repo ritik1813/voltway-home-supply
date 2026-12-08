@@ -275,11 +275,8 @@ ${breadcrumbHtml(crumbs)}
       areaServed: business.areaServed.map((n) => ({ '@type': 'Place', name: n })),
       url: `${SITE}${p}`,
       brand: svc.brands.map((b) => ({ '@type': 'Brand', name: b })),
-      hasOfferCatalog: {
-        '@type': 'OfferCatalog',
-        name: svc.navTitle,
-        itemListElement: svc.catalog.map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Product', name } })),
-      },
+      // No hasOfferCatalog: listing items as priceless Products raised Search Console
+      // "Product snippets" errors (2026-12). Don't add Product, Offer prices or ratings here.
     },
     webPageLd(p, svc.title, svc.description, { mainEntity: { '@id': `${SITE}${p}#service` } }),
     breadcrumbLd(crumbs),

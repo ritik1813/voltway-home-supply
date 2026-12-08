@@ -10,13 +10,6 @@ export const services = [
     lede: 'Everything from the meter to the last light point, sourced through authorised brand channels and quoted against your material list at current trade rates. Based in Sector 52, delivering across Gurgaon, Delhi, Noida, Faridabad and Ghaziabad.',
     serviceType: 'Electrical material supply',
     brands: ['Polycab', 'Havells', 'Finolex', 'Legrand', 'Schneider Electric', 'Anchor by Panasonic', 'GM Modular', 'Wipro'],
-    catalog: [
-      'FR / FRLS house wire 0.75 to 6 sq mm', 'Multi-strand flexible wire', 'Submain and armoured cable', 'CAT-6 LAN cable', 'Coaxial and CCTV cable',
-      'Modular switches and sockets', '6A / 16A sockets', 'Dimmers and fan regulators', 'USB charging sockets',
-      'MCBs 6A to 63A', 'RCCB / ELCB', 'Isolators and changeover switches', 'SPN / TPN distribution boards', 'Surge protection devices',
-      'LED panel lights', 'COB and recessed downlights', 'LED strip and profile lighting', 'Track and spot lights', 'Outdoor and garden lights',
-      'Ceiling fans (standard and BLDC)', 'Exhaust and ventilation fans', 'ISI PVC conduit and accessories', 'Concealed metal and PVC boxes', 'Casing-capping',
-    ],
     related: ['one-supplier-electrical-plumbing-material-gurgaon', 'electrical-material-list-3bhk-flat-gurgaon', 'polycab-vs-havells-vs-finolex-house-wire', 'mcb-rccb-distribution-board-sizing-flat', 'bldc-vs-normal-ceiling-fan-gurgaon', 'boq-material-supply-contractors-builders-ncr'],
     body: `
 ## What we supply
@@ -69,13 +62,6 @@ Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course
     lede: 'Complete water supply, bathroom and drainage material, from the CPVC inside the wall to the CP fittings and sanitaryware you see every day. Quoted brand-wise against your plumber’s list or project BOQ, delivered across Gurgaon and NCR.',
     serviceType: 'Plumbing and sanitary material supply',
     brands: ['Jaquar', 'Astral', 'Supreme', 'Ashirvad', 'Hindware', 'Cera', 'Kohler', 'Grohe'],
-    catalog: [
-      'CPVC pipes and fittings', 'UPVC pipes and fittings', 'Composite / multilayer pipes', 'Brass transition fittings', 'Solvent cement and sealants',
-      'Ball valves and gate valves', 'Angle valves and concealed stop cocks', 'Pressure reducing valves', 'Non-return valves',
-      'Basin and sink mixers', 'Shower mixers and diverters', 'Overhead and hand showers', 'Health faucets and bib cocks', 'Concealed cisterns and flush plates',
-      'Wall-hung and floor-mounted WCs', 'Wash basins and counter-top basins', 'Urinals and accessories',
-      'SWR and drainage pipes', 'Floor traps and gratings', 'Overhead water tanks', 'Bathroom accessories',
-    ],
     related: ['one-supplier-electrical-plumbing-material-gurgaon', 'cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats', 'bathroom-renovation-plumbing-material-checklist', 'electrical-material-list-3bhk-flat-gurgaon', 'boq-material-supply-contractors-builders-ncr'],
     body: `
 ## What we supply
@@ -128,11 +114,6 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
     lede: 'Smart switches, locks, video door phones, sensors and lighting that work with the wiring you already have. Quoted together with the electrical list so the automation and the conventional material arrive from one supplier, on one invoice.',
     serviceType: 'Home automation material supply',
     brands: ['Legrand', 'Schneider Electric', 'Havells', 'Anchor by Panasonic', 'Wipro', 'GM Modular'],
-    catalog: [
-      'Wi-Fi smart switches and touch panels', 'Retrofit smart modules behind existing switches', 'Smart fan regulators and dimmers', 'Smart plugs and 16A smart sockets',
-      'Smart door locks (fingerprint, PIN, card, app)', 'Video door phones and smart doorbells', 'Motion, door and water-leak sensors',
-      'Smart LED bulbs, strips and downlights', 'Smart curtain and blind motors', 'Wireless hubs and gateways', 'Smart IR blasters for AC and TV',
-    ],
     related: ['home-automation-starter-kit-gurgaon-flat', 'electrical-material-list-3bhk-flat-gurgaon', 'electrical-material-supplier-gurgaon'],
     body: `
 ## What we supply
@@ -180,10 +161,6 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
     lede: 'For electrical and plumbing contractors, MEP teams and developers who need material priced against the BOQ, dispatched in phases and billed on one account, instead of requoting every order at a retail counter.',
     serviceType: 'Construction material procurement and supply',
     brands: ['Polycab', 'Havells', 'Finolex', 'Legrand', 'Schneider Electric', 'Astral', 'Ashirvad', 'Jaquar', 'Hindware'],
-    catalog: [
-      'BOQ-based brand-wise quotation', 'Rate holding for confirmed orders', 'Phase-wise scheduled dispatch', 'Mid-project top-up orders',
-      'Single running account across towers and phases', 'Consolidated GST billing', 'Equivalent-brand options on long lead items', 'Site delivery across Gurgaon and NCR',
-    ],
     related: ['one-supplier-electrical-plumbing-material-gurgaon', 'how-to-get-boq-quote-electrical-plumbing-supplier', 'builders-guide-choosing-material-supplier-ncr', 'electrical-material-supplier-gurgaon', 'plumbing-material-supplier-gurgaon'],
     body: `
 ## How project supply works with us

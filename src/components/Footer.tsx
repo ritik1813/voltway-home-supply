@@ -28,15 +28,16 @@ export function Footer() {
               <li><a href="#reviews">Reviews</a></li>
               <li><a href="#why">Why Us</a></li>
               <li><a href="/blog/">Blog</a></li>
+              <li><a href="/service-areas/">Service Areas</a></li>
             </ul>
           </div>
           <div className="footer-col">
             <h5>Categories</h5>
             <ul>
-              <li><a href="#products">Electrical Supply</a></li>
-              <li><a href="#products">Plumbing Supply</a></li>
-              <li><a href="#products">Home Automation Supply</a></li>
-              <li><a href="#packages">Site Material Supply</a></li>
+              <li><a href="/electrical-material-supplier-gurgaon/">Electrical Supply</a></li>
+              <li><a href="/plumbing-material-supplier-gurgaon/">Plumbing Supply</a></li>
+              <li><a href="/home-automation-supplier-gurgaon/">Home Automation Supply</a></li>
+              <li><a href="/boq-material-supply-contractors-builders-ncr/">Site Material Supply</a></li>
             </ul>
           </div>
           <div className="footer-col">
