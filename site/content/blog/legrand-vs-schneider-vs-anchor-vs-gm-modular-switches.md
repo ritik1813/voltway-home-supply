@@ -2,6 +2,7 @@
 title: "Legrand vs Schneider vs Anchor vs GM: which modular switches should you buy in Gurgaon?"
 description: "A dealer's comparison of the four modular switch brands Gurgaon electricians ask for most: Anchor by Panasonic, Legrand, Schneider Electric and GM Modular. Ranges from budget to premium, which is cheaper, what actually differs, the mistakes that cost money and which to choose for a flat, a rental or a project."
 date: 2026-11-15
+updated: 2026-12-09
 category: Electrical
 keywords: legrand vs schneider switches, anchor roma vs legrand, best modular switches in india, legrand vs anchor which is better, gm modular vs anchor, modular switches price comparison, modular switches for 3bhk, switch brand comparison
 related: electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, fr-vs-frls-vs-hrfr-vs-hffr-house-wire, havells-vs-legrand-vs-schneider-mcb
@@ -16,7 +17,7 @@ Wire and MCBs are hidden once the job is done. Switches are the part of the elec
 | Background | India's highest-volume switch name, now part of Panasonic | French electrical group, strong in projects | French electrical group, strong in projects and switchgear | Indian brand known for design and accessories |
 | Entry ranges | Penta, Ziva | Britzy, Allzy | Livia | G-Magic |
 | Mainstream ranges | Roma | Mylinc, Lyncus | Opale | Four Five |
-| Premium ranges | Vision | Myrius, Arteor | ZENcelo, Unica, AvatarOn | Casa Viva |
+| Premium ranges | Vision (now sold under the Panasonic name) | Myrius, Arteor | ZENcelo, Unica, AvatarOn | Casa Viva |
 | Price band overall | Lowest to middle | Middle to high | Middle to high | Low to middle |
 | Where it is strongest | Value, availability of spares in every market | Feel and finish, consultant acceptance | Finish, matching switchgear from one brand | Colours, USB and accessory modules |
 
@@ -28,7 +29,7 @@ Tier matters far more than brand. Roughly, from lowest to highest:
 
 1. **Entry:** Anchor Penta and Ziva, GM G-Magic, Legrand Britzy and Allzy, Schneider Livia.
 2. **Mainstream:** Anchor Roma, Legrand Mylinc and Lyncus, Schneider Opale, GM Four Five.
-3. **Upper and premium:** Legrand Myrius and Arteor, Schneider ZENcelo, Unica and AvatarOn, Anchor Vision, GM Casa Viva.
+3. **Upper and premium:** Legrand Myrius and Arteor, Schneider ZENcelo, Unica and AvatarOn, Panasonic Vision, GM Casa Viva.
 
 Within one tier the brands sit close to each other on a full flat. Between the entry tier and the premium tier the bill can multiply, and most of that jump is in the plates, not the switches. Glass, metal and coloured plates are where premium ranges earn their price.
 

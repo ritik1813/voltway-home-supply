@@ -11,7 +11,32 @@ const nav = [
   ['/home-automation-supplier-gurgaon/', 'Home Automation'],
   ['/service-areas/', 'Areas'],
   ['/blog/', 'Blog'],
+  ['/about/', 'About'],
 ];
+
+// The owner's sales message (2026-12-09): the whole list from one place, genuine major brands through
+// a wide network of authorised top-level distributors, competitive market prices. Six wordings rotate
+// across pages so the same sentence is not repeated verbatim on every page.
+const CTA_VARIANTS = [
+  ['Your whole electrical and plumbing list, from one place.',
+    'Genuine Polycab, Havells, Legrand, Schneider, Jaquar, Parryware and Hindware material, sourced through our wide network of authorised top-level distributors, at competitive market prices. One quote, one delivery, one GST bill.'],
+  ['Send your BOQ or material list. Get a brand-wise quote.',
+    'We buy through authorised top-level distributors of the major brands, so you get genuine material at competitive market prices, all from one place, delivered across Gurgaon and NCR, usually within a day.'],
+  ['Every electrical and plumbing item. One supplier. Competitive market prices.',
+    'From wire, switches and MCBs to CPVC pipes, bath fittings and sanitaryware: one quote for the complete list, genuine brands through our network of authorised distributors, one delivery to your site.'],
+  ['Stop chasing three shops for one project.',
+    'Get the whole electrical, plumbing and home automation list from one place. Our wide network of authorised top-level distributors means genuine major brands at competitive market prices.'],
+  ['Genuine major brands at competitive market prices.',
+    'Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and more, sourced through authorised top-level distributors. Send your list once and get one brand-wise quote for everything.'],
+  ['One place for the complete material list.',
+    'Flat, office, factory or full project: we quote every electrical and plumbing item on your list at competitive market prices, supplied genuine through our network of authorised top-level distributors.'],
+];
+
+function pick(list, key) {
+  let h = 0;
+  for (const ch of String(key)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return list[h % list.length];
+}
 
 // Script tags for Vercel Web Analytics and the lead-tracking layer; used by the generated pages
 // and injected into the home page at build time, so every page has them in its HTML.
@@ -27,11 +52,12 @@ export function trackingTags() {
 
 export function ctaBand(context) {
   const msg = `Hi JP Pro Supply, I'm reading your page on ${context}. I'd like a quote for my material list.`;
+  const [heading, text] = pick(CTA_VARIANTS, context);
   return `
 <section class="cta" aria-label="Get a quote" data-track="CTA">
   <div>
-    <h2>Send your BOQ or material list. Get a brand-wise quote.</h2>
-    <p>Flat, site or full project. We quote against your actual list at current trade rates and deliver across Gurgaon and NCR, usually within a day.</p>
+    <h2>${esc(heading)}</h2>
+    <p>${esc(text)}</p>
   </div>
   <div class="actions">
     <a class="btn btn-wa" href="${waLink(msg)}" rel="noopener">${WA_ICON} WhatsApp ${esc(business.phoneDisplay)}</a>
@@ -76,6 +102,15 @@ export function sidebar({ related = [], context }) {
     <p class="nap">Send your material list or BOQ. Brand-wise quote at trade rates, delivery across Gurgaon &amp; NCR.</p>
     <a class="btn btn-wa" href="${waLink(msg)}" rel="noopener">${WA_ICON} WhatsApp us</a>
     <a class="btn btn-ghost" href="${business.siteUrl}/#quote">Quote form on jpprosupply.com</a>
+  </div>
+  <div class="card">
+    <h3>Why JP Pro Supply</h3>
+    <ul>
+      <li><strong>Everything in one place:</strong> electrical, plumbing &amp; sanitary and home automation on one quote.</li>
+      <li><strong>Genuine major brands</strong> through a wide network of authorised top-level distributors.</li>
+      <li><strong>Competitive market prices</strong> on the full list, one GST bill.</li>
+    </ul>
+    <a href="/about/">About JP Pro Supply</a>
   </div>
   <div class="card nap">
     <strong>${esc(business.name)}</strong>
@@ -162,6 +197,7 @@ ${body}
       <div>
         <h5>Read</h5>
         <ul>
+          <li><a href="/about/">About JP Pro Supply</a></li>
           <li><a href="/blog/">Blog: buying guides &amp; checklists</a></li>
           <li><a href="/service-areas/">Service areas in Gurgaon &amp; NCR</a></li>
           <li><a href="${business.siteUrl}/#products">Products on jpprosupply.com</a></li>

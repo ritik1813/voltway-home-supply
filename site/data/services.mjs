@@ -58,10 +58,10 @@ Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course
     kicker: 'Plumbing & sanitary supply',
     title: 'Plumbing & sanitary material supplier in Gurgaon & NCR',
     metaTitle: 'Plumbing & Sanitary Material Supplier in Gurgaon & NCR | CPVC, UPVC, Jaquar, Hindware | JP Pro Supply',
-    description: 'CPVC, UPVC and composite pipes and fittings from Astral, Ashirvad and Supreme, CP bath fittings from Jaquar, Kohler and Grohe, sanitaryware from Hindware and Cera, tanks, valves and drainage. Quoted on the same BOQ as your electrical material, one supplier for the whole flat or site, delivered across Gurgaon and Delhi NCR by JP Pro Supply.',
+    description: 'CPVC, UPVC and composite pipes and fittings from Astral, Ashirvad and Supreme, CP bath fittings from Jaquar, Kohler and Grohe, sanitaryware from Hindware, Parryware and Cera, tanks, valves and drainage. Quoted on the same BOQ as your electrical material, one supplier for the whole flat or site, delivered across Gurgaon and Delhi NCR by JP Pro Supply.',
     lede: 'Complete water supply, bathroom and drainage material, from the CPVC inside the wall to the CP fittings and sanitaryware you see every day. Quoted brand-wise against your plumber’s list or project BOQ, delivered across Gurgaon and NCR.',
     serviceType: 'Plumbing and sanitary material supply',
-    brands: ['Jaquar', 'Astral', 'Supreme', 'Ashirvad', 'Hindware', 'Cera', 'Kohler', 'Grohe'],
+    brands: ['Jaquar', 'Astral', 'Supreme', 'Ashirvad', 'Hindware', 'Parryware', 'Cera', 'Kohler', 'Grohe'],
     related: ['one-supplier-electrical-plumbing-material-gurgaon', 'cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats', 'bathroom-renovation-plumbing-material-checklist', 'electrical-material-list-3bhk-flat-gurgaon', 'boq-material-supply-contractors-builders-ncr'],
     body: `
 ## What we supply
@@ -72,7 +72,7 @@ Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course
 
 **CP bath fittings.** Basin, sink and shower mixers, diverters and concealed bodies, overhead and hand showers, health faucets, bib cocks and bathroom accessories from Jaquar, Kohler, Grohe, Hindware and Cera, matched to the exact series and finish specified.
 
-**Sanitaryware.** Wall-hung and floor-mounted WCs, concealed cisterns and flush plates, wash basins, counter-top basins, urinals and seat covers.
+**Sanitaryware.** Wall-hung and floor-mounted WCs, concealed cisterns and flush plates, wash basins, counter-top basins, urinals and seat covers from Hindware, Parryware, Cera, Jaquar and Kohler.
 
 **Drainage and storage.** SWR pipes and fittings, floor traps and gratings, overhead and loft tanks.
 
@@ -99,7 +99,7 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
     faqs: [
       { q: 'Which CPVC brands do you supply in Gurgaon?', a: 'Astral, Ashirvad and Supreme are stocked as standard, with Prince and Finolex available on request. We quote the brand your plumber or BOQ specifies.' },
       { q: 'Can you supply Jaquar, Kohler or Grohe fittings in a specific series?', a: 'Yes. Give us the series and finish, for example Jaquar Kubix Prime in chrome or Kohler July, and we quote that exact range including concealed bodies and spares.' },
-      { q: 'Do you supply sanitaryware along with pipes and fittings?', a: 'Yes. WCs, concealed cisterns, basins and urinals from Hindware, Cera, Jaquar and Kohler are quoted on the same list as the pipes, valves and CP fittings.' },
+      { q: 'Do you supply sanitaryware along with pipes and fittings?', a: 'Yes. WCs, concealed cisterns, basins and urinals from Hindware, Parryware, Cera, Jaquar and Kohler are quoted on the same list as the pipes, valves and CP fittings.' },
       { q: 'Can you split delivery between concealed and finishing stages?', a: 'Yes. Most flat and site orders go out in two or three dispatches: pipes, valves and concealed bodies first, CP fittings and sanitaryware at finishing.' },
       { q: 'Do you deliver plumbing material to Noida, Faridabad or Delhi?', a: 'Yes. Standard dispatch covers all of Gurgaon and NCR including Delhi, Noida, Greater Noida, Faridabad and Ghaziabad.' },
     ],

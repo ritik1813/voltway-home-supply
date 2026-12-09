@@ -27,6 +27,7 @@ export function Footer() {
               <li><a href="#packages">Solutions</a></li>
               <li><a href="#reviews">Reviews</a></li>
               <li><a href="#why">Why Us</a></li>
+              <li><a href="/about/">About Us</a></li>
               <li><a href="/blog/">Blog</a></li>
               <li><a href="/service-areas/">Service Areas</a></li>
             </ul>

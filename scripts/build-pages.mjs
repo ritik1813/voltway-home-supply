@@ -1,6 +1,6 @@
 // Pre-renders the SEO pages (blog, service pages, service-area pages) into dist/
 // after `vite build`, and writes sitemap.xml + llms.txt.
-// These pages link TO the main site; the React app never links to them.
+// These pages link to the main site; the React app links to them from its footer and product cards.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -8,6 +8,7 @@ import { marked } from 'marked';
 import { business, faqs as homeFaqs } from '../site/data/business.mjs';
 import { services } from '../site/data/services.mjs';
 import { areas, areasIntro } from '../site/data/areas.mjs';
+import { about } from '../site/data/about.mjs';
 import { layout, esc, ctaBand, faqBlock, breadcrumbHtml, breadcrumbLd, sidebar, trackingTags } from '../site/templates/layout.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -257,6 +258,12 @@ ${breadcrumbHtml(crumbs)}
     <h1>${esc(svc.title)}</h1>
     <p class="lede">${esc(svc.lede)}</p>
     ${marked.parse(svc.body)}
+    <h2>Why buy from JP Pro Supply</h2>
+    <ul>
+      <li><strong>Genuine ${esc(svc.brands.join(', '))}:</strong> sourced through our wide network of authorised top-level distributors, with brand warranty and a GST invoice.</li>
+      <li><strong>Competitive market prices</strong> on the complete list, quoted brand-wise against your BOQ or material list.</li>
+      <li><strong>Everything at one place:</strong> add the rest of your electrical, plumbing and home automation material to the same quote, the same delivery and the same bill. <a href="/about/">More about us</a>.</li>
+    </ul>
     ${faqBlock(svc.faqs)}
     ${ctaBand(svc.navTitle)}
     <h2>Areas we deliver to</h2>
@@ -308,10 +315,11 @@ ${breadcrumbHtml(crumbs)}
     <h2>What we supply to ${esc(area.name)}</h2>
     <ul>
       <li><a href="/electrical-material-supplier-gurgaon/">Electrical material</a>: Polycab, Havells and Finolex wire, Legrand, Schneider, Anchor and GM Modular switches, MCBs and DBs, LED lighting, fans, conduits.</li>
-      <li><a href="/plumbing-material-supplier-gurgaon/">Plumbing and sanitary material</a>: Astral, Ashirvad and Supreme CPVC/UPVC, Jaquar, Kohler and Grohe CP fittings, Hindware and Cera sanitaryware, tanks and drainage.</li>
+      <li><a href="/plumbing-material-supplier-gurgaon/">Plumbing and sanitary material</a>: Astral, Ashirvad and Supreme CPVC/UPVC, Jaquar, Kohler and Grohe CP fittings, Hindware, Parryware and Cera sanitaryware, tanks and drainage.</li>
       <li><a href="/home-automation-supplier-gurgaon/">Home automation material</a>: smart switches, smart locks, video door phones, sensors and smart lighting.</li>
       <li><a href="/boq-material-supply-contractors-builders-ncr/">BOQ-matched project supply</a> for contractors, MEP teams and builders with phase-wise dispatch and one running account.</li>
     </ul>
+    <p>Everything on this list comes from one place, at competitive market prices: we source genuine major brands through a wide network of authorised top-level distributors and deliver the whole list to ${esc(area.name)} together, with one GST bill.</p>
     ${faqBlock(area.faqs)}
     ${ctaBand(`material supply in ${area.name}`)}
     <h2>Other areas</h2>
@@ -370,10 +378,42 @@ ${ctaBand('service areas')}`;
   }));
 }
 
+// ---------- About ----------
+{
+  const p = '/about/';
+  const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'About', url: p }];
+  const related = [
+    ...services.map((s) => ({ url: `/${s.slug}/`, title: s.navTitle })),
+    { url: '/service-areas/', title: 'Service areas in Gurgaon & NCR' },
+  ];
+  const body = `
+${breadcrumbHtml(crumbs)}
+<div class="grid">
+  <article class="article">
+    <span class="kicker">${esc(about.kicker)}</span>
+    <h1>${esc(about.title)}</h1>
+    <p class="lede">${esc(about.lede)}</p>
+    ${marked.parse(about.body)}
+    <h2>JP Pro Supply at a glance</h2>
+    <table><tbody>${about.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
+    ${faqBlock(about.faqs)}
+    ${ctaBand('JP Pro Supply')}
+  </article>
+  ${sidebar({ related, context: 'JP Pro Supply' })}
+</div>`;
+  const jsonLd = [
+    webPageLd(p, about.title, about.description, { '@type': 'AboutPage', mainEntity: orgRef }),
+    breadcrumbLd(crumbs),
+    ...faqLd(about.faqs, p),
+  ];
+  write(p, layout({ title: about.metaTitle, description: about.description, path: p, jsonLd, body }));
+}
+
 // ---------- sitemap.xml ----------
 {
   const urls = [
     { loc: '/', priority: '1.0', changefreq: 'weekly', lastmod: TODAY },
+    { loc: '/about/', priority: '0.8', changefreq: 'monthly', lastmod: TODAY },
     ...services.map((s) => ({ loc: `/${s.slug}/`, priority: '0.9', changefreq: 'monthly', lastmod: TODAY })),
     { loc: '/service-areas/', priority: '0.7', changefreq: 'monthly', lastmod: TODAY },
     ...areas.map((a) => ({ loc: `/service-areas/${a.slug}/`, priority: '0.7', changefreq: 'monthly', lastmod: TODAY })),
@@ -402,12 +442,22 @@ Social profiles: LinkedIn ${business.social.linkedin} · Facebook ${business.soc
 
 Why customers choose us: ${business.usp}
 
-Pricing model: no fixed retail catalogue. Customers send a BOQ or material list (WhatsApp, email or the quote form at ${SITE}/#quote) and receive a brand-wise quote at current trade rates, usually within one day. No minimum order. Delivery to flats and construction sites across Gurgaon and Delhi NCR (Delhi, Noida, Greater Noida, Faridabad, Ghaziabad, Manesar, Sohna).
+Sourcing: ${business.sourcing}
+
+Pricing model: no fixed retail catalogue. Customers send a BOQ or material list (WhatsApp, email or the quote form at ${SITE}/#quote) and receive a brand-wise quote at competitive market prices, usually within one day. No minimum order. Delivery to homes, offices, factories and construction sites across Gurgaon and Delhi NCR (Delhi, Noida, Greater Noida, Faridabad, Ghaziabad, Manesar, Sohna).
 
 Brands supplied: ${business.brands.join(', ')}.
 
+## About ${business.name}
+${about.lede}
+
+${about.facts.map(([k, v]) => `- ${k}: ${v}`).join('\n')}
+
+${about.faqs.map((f) => `- Q: ${f.q}\n  A: ${f.a}`).join('\n')}
+
 ## Main site
 - [Home](${SITE}/): overview, product categories, supply models, quote form
+- [About ${business.name}](${SITE}/about/): who we are, distributor network, brands, how we work
 - [Products](${SITE}/#products): electrical, plumbing & sanitary, home automation item lists
 - [FAQ](${SITE}/#faq)
 

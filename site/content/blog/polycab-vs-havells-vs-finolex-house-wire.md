@@ -2,7 +2,7 @@
 title: "Polycab vs Havells vs Finolex: which house wire should you buy in Gurgaon?"
 description: "A dealer's comparison of the three house-wire brands most Gurgaon electricians ask for: conductor quality, FR vs FRLS vs HFFR grades, price positioning, how to spot fake wire in the NCR market and which to choose for a flat, a builder floor or a project."
 date: 2026-10-19
-updated: 2026-11-15
+updated: 2026-12-09
 category: Electrical
 keywords: polycab vs havells wire, finolex vs polycab, best house wire brand india, FR vs FRLS wire, house wiring wire gurgaon, fake wire check
 related: fr-vs-frls-vs-hrfr-vs-hffr-house-wire, electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, mcb-rccb-distribution-board-sizing-flat
@@ -19,7 +19,7 @@ Ask three electricians in Gurgaon which wire to buy and you will hear Polycab, H
 | Grades commonly stocked | FR, FRLS, heat-resistant low-smoke (Green Wire), HFFR | HRFR (Life Line Plus), FRLS (Life Guard), HFFR (Life Shield) | FR, FRLS |
 | Conductor | Electrolytic copper, multi-strand | Electrolytic copper, multi-strand | Electrolytic copper, multi-strand |
 | Where it is strongest | Projects and bulk; widest size range | Flats where the owner is brand-conscious | Value with a trusted name; wide electrician acceptance |
-| Counterfeit risk in NCR | High (most-copied brand) | Medium | Medium |
+| Counterfeit risk in NCR | High (best-sellers are copied most) | Present | Present |
 
 Prices move with copper and are quoted per coil at the time of order, which is why we do not print numbers here. The gap between the three on a 3BHK list is usually a few percent, smaller than the gap between FR and FRLS within one brand.
 
@@ -39,13 +39,13 @@ We compare the grades in detail, including HRFR, in [FR vs FRLS vs HRFR vs HFFR 
 
 ## The real problem: fake wire
 
-Polycab is the most counterfeited electrical brand in India, and Havells and Finolex are not far behind. Fake coils look identical and are sold at prices that seem like a good deal. The copper is undersized or alloyed, the insulation is recycled PVC, and the wire runs hot under load. Most "wire fire" stories from Gurgaon societies trace back to this.
+The best-selling wire brands are the ones counterfeiters copy most, and Polycab, Havells and Finolex are all copied. Fake coils look identical and are sold at prices that seem like a good deal. The copper is undersized or alloyed, the insulation is recycled PVC, and the wire runs hot under load, which is exactly the kind of wiring that causes fires inside walls. Our [guide to spotting fake wire, MCBs and taps](/blog/fake-vs-genuine-electrical-plumbing-material-how-to-check/) covers the checks in detail.
 
 Checks you can do on delivery:
 
 1. **Weight.** A genuine 90 m coil of 2.5 sq mm wire weighs noticeably more than a fake; ask your dealer for the brand's published coil weight and put it on a kitchen scale.
 2. **Printing.** Brand, size, grade, ISI mark and licence number should be printed along the wire at regular intervals, crisp, not smudged.
-3. **Packaging and hologram.** All three use holograms and QR or SMS verification on the pack. Scan it.
+3. **Packaging and brand checks.** Look for the brand's own label, hologram or QR code where it uses one, and confirm the current verification method on the brand's official website. Verify the ISI licence number in the BIS Care app.
 4. **Strand count and colour.** Cut a short length: strands should be bright copper, not dull or reddish-brown, and the count should match the brand's specification.
 5. **Invoice.** A GST invoice from an authorised dealer naming the brand is your warranty document and your evidence.
 
@@ -78,7 +78,7 @@ FR wire resists catching fire and self-extinguishes. FRLS does the same and also
 
 ### How do I check if Polycab wire is genuine?
 
-Weigh the coil against the published weight, check the continuous printing along the wire for brand, size, ISI mark and licence number, scan the hologram or QR on the pack, and insist on a GST invoice from an authorised dealer with the brand named. Avoid coils priced well below the market.
+Weigh the coil against the published weight, check the continuous printing along the wire for brand, size, ISI mark and licence number, verify the ISI licence number in the BIS Care app and any brand check on the pack, and insist on a GST invoice from an authorised dealer with the brand named. Avoid coils priced well below the market.
 
 ### Which wire brand do builders in Gurgaon use?
 

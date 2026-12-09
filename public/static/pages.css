@@ -65,7 +65,7 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 .logo .brand-name .b { color: var(--brand-blue); }
 .logo .brand-cats { display: block; font-size: 10px; letter-spacing: 1.8px; color: var(--slate); }
 .site-nav { display: flex; gap: 18px; font-size: 14.5px; font-weight: 500; }
-.site-nav a { color: var(--navy); text-decoration: none; }
+.site-nav a { color: var(--navy); text-decoration: none; white-space: nowrap; }
 .site-nav a:hover { color: var(--brand-orange); }
 .header-cta { display: flex; gap: 8px; align-items: center; }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid transparent; white-space: nowrap; transition: transform .15s ease, box-shadow .15s ease; }
