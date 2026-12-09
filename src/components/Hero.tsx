@@ -83,6 +83,10 @@ export function Hero() {
             </div>
             <div className="item">
               <CircleCheckIcon />
+              Authorised Top-Level Distributor Network
+            </div>
+            <div className="item">
+              <CircleCheckIcon />
               Small Flats to Large Projects
             </div>
           </div>

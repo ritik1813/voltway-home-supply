@@ -221,3 +221,9 @@ Entry format:
 - **Files:** `site/content/blog/hindware-vs-parryware-vs-cera-vs-jaquar-sanitaryware.md`, `PROJECT.md`, `PROGRESS.md`
 - **Why:** Owner request: check the recommendation online rather than state an unverified preference.
 - **Status:** done — build and lint pass; 44 pages, 44 JSON-LD blocks parse, 0 Product types, Vercel tag once on all 44, 0 broken internal links. Pushed to `main`. Pending owner: request indexing for `/about/` and the five new posts; choose a home-page sales line.
+
+## 2026-12-09 — Home page badge: Authorised Top-Level Distributor Network
+- **What:** Added a fourth hero trust badge, "Authorised Top-Level Distributor Network", after "Genuine Brands at Best Trade Rates". The owner chose this option over rewriting the hero paragraph.
+- **Files:** `src/components/Hero.tsx`
+- **Why:** The home page already said "one supplier" and "best trade rates" but not the distributor network; a badge was the smallest change.
+- **Status:** done — build and lint pass and the badge is in the pre-rendered home HTML. No browser screenshot was taken because the machine had only 0.6 GB of free memory; the badge row already uses `flex-wrap` and stacks into a column on phones.
