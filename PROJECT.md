@@ -78,7 +78,7 @@ A plain, genuine local-business page — not a startup landing page. Copy stays 
 - [x] Google Search Console property `https://www.jpprosupply.com/` verified by HTML file and `sitemap.xml` submitted; Bing Webmaster Tools set up (owner, 2026-10-19).
 - [x] Postal code 122003 confirmed by owner (2026-10-19). No Google Business Profile exists yet; create one, then add its URL to `sameAs`.
 - [x] Search Console connected to Claude Code (local `mcp-search-console` 0.4.2 with a read-only service account on `sc-domain:jpprosupply.com`, 2026-11-13), so rankings, indexing and crawl dates can be read directly. The Links (backlinks) report is not exposed by the API; it is only on the Search Console website.
-- [x] Google Analytics 4 (Measurement ID `G-JYFCJ15VR8`, property 563559510) and Microsoft Clarity (project `zpcxypkvu4`) IDs set in `business.analytics`, so the lead events now reach both (2026-12-07). Claude Code has no GA connection; Search Console is the only Google data it can read.
+- [x] Google Analytics 4 (Measurement ID `G-JYFCJ15VR8`, property 563559510) and Microsoft Clarity (project `zpcxypkvu4`) IDs set in `business.analytics`, so the lead events now reach both (2026-12-07). Claude Code reads GA4 through the `ga4` connector (analytics-mcp, added 2026-12); if it times out at session start, reconnect it with `/mcp`.
 - [x] `contact_whatsapp`, `contact_call` and `quote_form_submit` registered as GA4 key events by the owner (2026-12-07).
 - [x] GA4 property linked to Search Console for `jpprosupply.com` by the owner (2026-12-07).
 - [x] Google re-read the four supplier pages and the home page after the 2026-12-08 fix (owner requested indexing 2026-12-09); all five crawled 2026-12-09, all 64 Product-snippet errors cleared, only Breadcrumbs detected.

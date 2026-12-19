@@ -221,6 +221,15 @@ ${body}
     </div>
   </div>
 </footer>
+${floatingWhatsApp(title)}
 </body>
 </html>`;
+}
+
+// Floating WhatsApp button on every generated page, like the chat bubble on the home page. It is a plain
+// link (no pop-up) so it works before any script loads; track.js adds the (Ref XX-CHAT) code on tap.
+function floatingWhatsApp(title) {
+  const topic = String(title).split(' | ')[0].split(':')[0].trim();
+  const msg = `Hi JP Pro Supply, I'm on your page "${topic}". I'd like a quote for my material list.`;
+  return `<a class="float-wa" href="${waLink(msg)}" rel="noopener" data-track="CHAT" aria-label="Chat with JP Pro Supply on WhatsApp">${WA_ICON}</a>`;
 }

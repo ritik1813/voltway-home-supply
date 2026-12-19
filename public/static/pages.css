@@ -87,10 +87,10 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 .kicker { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--copper); margin-bottom: 10px; }
 .lede { font-size: 19.5px; color: var(--slate); max-width: var(--measure); }
 .meta { font-size: 14px; color: var(--slate); margin: 6px 0 26px; }
-.article { max-width: var(--measure); }
+.article { max-width: var(--measure); min-width: 0; }
 .article h2 { scroll-margin-top: 90px; }
 .grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 44px; align-items: start; }
-.sidebar { position: sticky; top: 90px; display: grid; gap: 18px; }
+.sidebar { position: sticky; top: 90px; display: grid; gap: 18px; min-width: 0; }
 .card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: 0 2px 8px rgba(11,27,43,.04); }
 .card h3 { margin-top: 0; font-size: 18px; }
 .card ul { padding-left: 1.1em; font-size: 15px; }
@@ -132,8 +132,15 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 .site-footer a:hover { color: var(--copper-light); }
 .site-footer .bottom { border-top: 1px solid rgba(255,255,255,.12); margin-top: 30px; padding-top: 18px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; }
 
+/* Floating WhatsApp button on every generated page (the home page has its own React version). */
+.float-wa { position: fixed; right: 24px; bottom: 24px; z-index: 30; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(11,27,43,.22); transition: transform .15s ease, box-shadow .15s ease; }
+.float-wa svg { width: 28px; height: 28px; }
+.float-wa:hover, .float-wa:focus-visible { color: #fff; transform: translateY(-2px) scale(1.05); box-shadow: 0 10px 26px rgba(11,27,43,.28); }
+
 @media (max-width: 900px) {
-  .grid { grid-template-columns: 1fr; }
+  /* minmax(0, 1fr), not 1fr: a plain 1fr column grows to fit a wide comparison table and pushes
+     the whole article past the edge of a phone screen. The table scrolls sideways in its own box. */
+  .grid { grid-template-columns: minmax(0, 1fr); }
   .sidebar { position: static; }
   .site-nav { display: none; }
   .cta { grid-template-columns: 1fr; padding: 24px; }
@@ -144,4 +151,14 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
   .header-cta .btn-ghost { display: none; }
   .site-footer .cols { grid-template-columns: 1fr; }
   .logo .brand-cats { display: none; }
+  .float-wa { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 54px; height: 54px; }
+  /* Comparison tables on phones: smaller text, columns wide enough to read, and the row label stays
+     pinned on the left while the reader swipes across the brands. */
+  table { font-size: 14px; }
+  thead th { padding: 9px 10px; }
+  tbody td { padding: 9px 10px; min-width: 128px; }
+  thead th:first-child, tbody td:first-child { position: sticky; left: 0; z-index: 1; }
+  tbody td:first-child { background: var(--white); min-width: 104px; box-shadow: 1px 0 0 var(--line); }
+  tbody tr:nth-child(even) td:first-child { background: #FCFBF8; }
+  .site-footer { padding-bottom: 88px; }
 }
