@@ -125,20 +125,34 @@ function webPageLd(pathname, name, description, extra = {}) {
 
 // Copper quote boxes in blog posts (2026-12-19): one straight after the first table of a comparison post
 // (posts with a 'compare:' line in their frontmatter), and the 'Getting a quote' paragraph turned into one.
-function withQuoteBoxes(html, data) {
+// 2026-12-21: 'quoteTitle:' (with optional 'quoteIntro:' / 'quoteButton:') puts a box worded for the post
+// after the first table instead; 'download:' adds a link to that table as a CSV file (see tableCsv).
+function withQuoteBoxes(html, data, slug) {
   const topic = String(data.title || '').split(':')[0].trim();
-  if (data.compare) {
-    const at = html.indexOf('</table>');
-    if (at !== -1) {
-      const box = quoteBox({
+  const at = html.indexOf('</table>');
+  if (at !== -1) {
+    let after = '';
+    if (data.download) {
+      after += `<p class="table-download"><a href="/blog/${slug}/${data.download}.csv" download>Download this table (CSV, opens in Excel or Google Sheets)</a></p>`;
+    }
+    if (data.quoteTitle) {
+      after += quoteBox({
+        title: data.quoteTitle,
+        html: '<p>Send your list or BOQ and we quote every line brand by brand, usually within 24 hours.</p>',
+        place: 'TBL',
+        intro: data.quoteIntro || `I'd like a quote. I'm reading your page "${topic}".`,
+        button: data.quoteButton || 'Get it priced on WhatsApp',
+      });
+    } else if (data.compare) {
+      after += quoteBox({
         title: `Want ${data.compare} priced side by side for your list?`,
         html: '<p>Send your list or BOQ and we quote every line brand by brand, usually within 24 hours.</p>',
         place: 'TBL',
         intro: `I'd like ${data.compare} priced side by side for my list.`,
         button: 'Get them priced on WhatsApp',
       });
-      html = html.slice(0, at + 8) + box + html.slice(at + 8);
     }
+    html = html.slice(0, at + 8) + after + html.slice(at + 8);
   }
   return html.replace(/(<h2 id="getting-a-quote">[^<]*<\/h2>\s*)<p>([\s\S]*?)<\/p>/, (m, head, para) => head + quoteBox({
     html: `<p>${para}</p>`,
@@ -146,6 +160,16 @@ function withQuoteBoxes(html, data) {
     intro: `I'd like a quote. I'm reading your page "${topic}".`,
     button: 'Get my quote on WhatsApp',
   }));
+}
+
+// The first markdown table of a post as CSV (UTF-8 with BOM so Excel shows ₹, ° and × correctly).
+function tableCsv(markdown) {
+  const table = marked.lexer(markdown).find((tok) => tok.type === 'table');
+  if (!table) return null;
+  const plain = (s) => String(s).replace(/\*\*|__/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<br\s*\/?>/gi, ' ').trim();
+  const cell = (s) => { const v = plain(s); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
+  const lines = [table.header.map((c) => cell(c.text)).join(','), ...table.rows.map((r) => r.map((c) => cell(c.text)).join(','))];
+  return '\uFEFF' + lines.join('\r\n') + '\r\n';
 }
 
 // ---------- Blog ----------
@@ -167,7 +191,9 @@ const posts = fs.readdirSync(blogDir).filter((f) => f.endsWith('.md')).map((file
     related: (data.related || '').split(',').map((s) => s.trim()).filter(Boolean),
     readingTime: Math.max(2, Math.round(content.split(/\s+/).length / 220)),
     faqs: extractFaqs(content),
-    html: withQuoteBoxes(marked.parse(content), data),
+    html: withQuoteBoxes(marked.parse(content), data, slug),
+    download: data.download || '',
+    csv: data.download ? tableCsv(content) : null,
   };
 }).sort((a, b) => (a.date < b.date ? 1 : -1));
 
@@ -182,6 +208,11 @@ function relatedLinks(slugs = [], limit = 5) {
 }
 
 for (const post of posts) {
+  if (post.download) {
+    if (!post.csv) throw new Error(`Blog post ${post.slug} has 'download:' but no table`);
+    fs.mkdirSync(path.join(dist, 'blog', post.slug), { recursive: true });
+    fs.writeFileSync(path.join(dist, 'blog', post.slug, `${post.download}.csv`), post.csv);
+  }
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'Blog', url: '/blog/' }, { name: post.title, url: post.path }];
   const related = relatedLinks(post.related);
   const otherPosts = posts.filter((p) => p.slug !== post.slug && p.category === post.category).slice(0, 3)
