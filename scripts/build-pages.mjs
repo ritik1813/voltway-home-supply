@@ -9,7 +9,7 @@ import { business, faqs as homeFaqs } from '../site/data/business.mjs';
 import { services } from '../site/data/services.mjs';
 import { areas, areasIntro } from '../site/data/areas.mjs';
 import { about } from '../site/data/about.mjs';
-import { layout, esc, ctaBand, faqBlock, breadcrumbHtml, breadcrumbLd, sidebar, trackingTags } from '../site/templates/layout.mjs';
+import { layout, esc, ctaBand, faqBlock, breadcrumbHtml, breadcrumbLd, sidebar, trackingTags, quoteBox } from '../site/templates/layout.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -123,6 +123,31 @@ function webPageLd(pathname, name, description, extra = {}) {
   );
 }
 
+// Copper quote boxes in blog posts (2026-12-19): one straight after the first table of a comparison post
+// (posts with a 'compare:' line in their frontmatter), and the 'Getting a quote' paragraph turned into one.
+function withQuoteBoxes(html, data) {
+  const topic = String(data.title || '').split(':')[0].trim();
+  if (data.compare) {
+    const at = html.indexOf('</table>');
+    if (at !== -1) {
+      const box = quoteBox({
+        title: `Want ${data.compare} priced side by side for your list?`,
+        html: '<p>Send your list or BOQ and we quote every line brand by brand, usually within 24 hours.</p>',
+        place: 'TBL',
+        intro: `I'd like ${data.compare} priced side by side for my list.`,
+        button: 'Get them priced on WhatsApp',
+      });
+      html = html.slice(0, at + 8) + box + html.slice(at + 8);
+    }
+  }
+  return html.replace(/(<h2 id="getting-a-quote">[^<]*<\/h2>\s*)<p>([\s\S]*?)<\/p>/, (m, head, para) => head + quoteBox({
+    html: `<p>${para}</p>`,
+    place: 'GETQ',
+    intro: `I'd like a quote. I'm reading your page "${topic}".`,
+    button: 'Get my quote on WhatsApp',
+  }));
+}
+
 // ---------- Blog ----------
 const posts = fs.readdirSync(blogDir).filter((f) => f.endsWith('.md')).map((file) => {
   const raw = fs.readFileSync(path.join(blogDir, file), 'utf8');
@@ -137,11 +162,12 @@ const posts = fs.readdirSync(blogDir).filter((f) => f.endsWith('.md')).map((file
     date: data.date,
     updated: data.updated || data.date,
     category: data.category || 'Guides',
+    compare: data.compare || '',
     keywords: (data.keywords || '').split(',').map((s) => s.trim()).filter(Boolean),
     related: (data.related || '').split(',').map((s) => s.trim()).filter(Boolean),
     readingTime: Math.max(2, Math.round(content.split(/\s+/).length / 220)),
     faqs: extractFaqs(content),
-    html: marked.parse(content),
+    html: withQuoteBoxes(marked.parse(content), data),
   };
 }).sort((a, b) => (a.date < b.date ? 1 : -1));
 
@@ -167,7 +193,7 @@ ${breadcrumbHtml(crumbs)}
     <span class="kicker">${esc(post.category)}</span>
     <h1>${esc(post.title)}</h1>
     <p class="lede">${esc(post.description)}</p>
-    <p class="meta">By ${esc(business.name)} · Published ${post.date}${post.updated !== post.date ? ` · Updated ${post.updated}` : ''} · ${post.readingTime} min read · Gurgaon &amp; NCR</p>
+    <p class="meta">By ${esc(business.name)} · Published ${post.date}${post.updated !== post.date ? ` · Updated ${post.updated}` : ''} · ${post.readingTime} min read · Based in Gurugram, delivering across India</p>
     ${post.html}
     ${ctaBand(post.title)}
   </article>
@@ -228,17 +254,17 @@ ${ctaBand('the JP Pro Supply blog')}`;
       '@id': `${SITE}/blog/#blog`,
       url: `${SITE}/blog/`,
       name: 'JP Pro Supply Blog',
-      description: 'Buying guides for electrical, plumbing and home automation material in Gurgaon and NCR.',
+      description: 'Buying guides for electrical, plumbing and home automation material, from JP Pro Supply: based in Gurugram, delivering across India.',
       publisher: orgRef,
       inLanguage: 'en-IN',
       blogPost: posts.map((p) => ({ '@id': `${SITE}${p.path}#article` })),
     },
-    webPageLd('/blog/', 'JP Pro Supply Blog', 'Buying guides for electrical, plumbing and home automation material in Gurgaon and NCR.', { '@type': 'CollectionPage' }),
+    webPageLd('/blog/', 'JP Pro Supply Blog', 'Buying guides for electrical, plumbing and home automation material, from JP Pro Supply: based in Gurugram, delivering across India.', { '@type': 'CollectionPage' }),
     breadcrumbLd(crumbs),
   ];
   write('/blog/', layout({
     title: 'Blog: Electrical, Plumbing & Home Automation Buying Guides for Gurgaon & NCR | JP Pro Supply',
-    description: 'Material checklists, brand comparisons and BOQ guides for flats, sites and projects in Gurgaon and Delhi NCR, from the team at JP Pro Supply.',
+    description: 'Material checklists, brand comparisons and BOQ guides for flats, sites and projects, from JP Pro Supply: based in Gurugram, delivering across India.',
     path: '/blog/',
     jsonLd,
     body,
@@ -260,7 +286,7 @@ ${breadcrumbHtml(crumbs)}
     ${marked.parse(svc.body)}
     <h2>Why buy from JP Pro Supply</h2>
     <ul>
-      <li><strong>Genuine ${esc(svc.brands.join(', '))}:</strong> sourced through our wide network of authorised top-level distributors, with brand warranty and a GST invoice.</li>
+      <li><strong>Genuine ${esc(svc.brands.join(', '))}:</strong> genuine brands with brand warranty and a GST invoice.</li>
       <li><strong>Competitive market prices</strong> on the complete list, quoted brand-wise against your BOQ or material list.</li>
       <li><strong>Everything at one place:</strong> add the rest of your electrical, plumbing and home automation material to the same quote, the same delivery and the same bill. <a href="/about/">More about us</a>.</li>
     </ul>
@@ -319,7 +345,7 @@ ${breadcrumbHtml(crumbs)}
       <li><a href="/home-automation-supplier-gurgaon/">Home automation material</a>: smart switches, smart locks, video door phones, sensors and smart lighting.</li>
       <li><a href="/boq-material-supply-contractors-builders-ncr/">BOQ-matched project supply</a> for contractors, MEP teams and builders with phase-wise dispatch and one running account.</li>
     </ul>
-    <p>Everything on this list comes from one place, at competitive market prices: we source genuine major brands through a wide network of authorised top-level distributors and deliver the whole list to ${esc(area.name)} together, with one GST bill.</p>
+    <p>Everything on this list comes from one place, at competitive market prices: genuine brands with a GST invoice, and we deliver the whole list to ${esc(area.name)} together, with one GST bill.</p>
     ${faqBlock(area.faqs)}
     ${ctaBand(`material supply in ${area.name}`)}
     <h2>Other areas</h2>
@@ -444,7 +470,7 @@ Why customers choose us: ${business.usp}
 
 Sourcing: ${business.sourcing}
 
-Pricing model: no fixed retail catalogue. Customers send a BOQ or material list (WhatsApp, email or the quote form at ${SITE}/#quote) and receive a brand-wise quote at competitive market prices, usually within one day. No minimum order. Delivery to homes, offices, factories and construction sites across Gurgaon and Delhi NCR (Delhi, Noida, Greater Noida, Faridabad, Ghaziabad, Manesar, Sohna).
+Pricing model: no fixed retail catalogue. Customers send a BOQ or material list (WhatsApp, email or the quote form at ${SITE}/#quote) and receive a brand-wise quote at competitive market prices, usually within one day. Orders from ₹50,000. Based in Gurugram, delivering across India to homes, offices, factories and construction sites; standard local dispatch covers Gurgaon, Delhi, Noida, Greater Noida, Faridabad, Ghaziabad, Manesar and Sohna.
 
 Brands supplied: ${business.brands.join(', ')}.
 

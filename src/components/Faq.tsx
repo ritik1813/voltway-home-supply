@@ -4,7 +4,7 @@ import { PlusIcon } from './icons';
 const FAQS = [
   {
     q: 'Is there a minimum order size?',
-    a: "No. We supply for a single flat as well as full projects — pricing is quoted against your actual material list either way.",
+    a: "Yes, orders start from ₹50,000. Above that, we supply anything from a single flat to a full project, quoted against your actual material list.",
   },
   {
     q: 'Can you supply across multiple towers or phases under one account?',
@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'Do you deliver outside Gurgaon?',
-    a: 'Our standard dispatch covers Gurgaon and NCR. For larger project orders we also ship select material further — confirm with us at the quoting stage.',
+    a: 'Yes. We are based in Gurugram and deliver across India. Gurgaon, Delhi, Noida, Faridabad and Ghaziabad get our standard local dispatch; for sites further away, confirm timing with us at the quoting stage.',
   },
 ];
 

@@ -16,7 +16,7 @@ export function Footer() {
             </div>
             <p style={{ fontSize: '14px', lineHeight: 1.7, maxWidth: '280px', color: 'rgba(247,244,236,0.6)' }}>
               Your one-stop, trusted supplier for electrical, plumbing and home automation
-              material. Small flats to large projects across Gurgaon &amp; NCR.
+              material. Small flats to large projects. Based in Gurugram, delivering across India.
             </p>
           </div>
           <div className="footer-col">
@@ -24,7 +24,7 @@ export function Footer() {
             <ul>
               <li><a href="#products">Products</a></li>
               <li><a href="#process">How It Works</a></li>
-              <li><a href="#packages">Solutions</a></li>
+              <li><a href="#solutions">Solutions</a></li>
               <li><a href="#reviews">Reviews</a></li>
               <li><a href="#why">Why Us</a></li>
               <li><a href="/about/">About Us</a></li>
@@ -46,7 +46,7 @@ export function Footer() {
             <ul>
               <li><a href="tel:+919310765871">+91 93107 65871</a></li>
               <li><a href="mailto:contact@jpprosupply.com">contact@jpprosupply.com</a></li>
-              <li>Gurgaon &amp; NCR</li>
+              <li>Based in Gurugram, delivering across India</li>
               <li>Mon–Sat, 9:30am–7:30pm</li>
             </ul>
             <div className="footer-social">

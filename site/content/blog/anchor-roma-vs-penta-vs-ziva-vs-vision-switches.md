@@ -3,6 +3,7 @@ title: "Anchor Roma vs Penta vs Ziva vs Vision: which is better, which to skip"
 description: "Anchor Roma vs Penta vs Ziva vs Vision switches, compared by a Gurgaon dealer: what really differs, which suits a flat, a rental or a project, and what to skip."
 date: 2026-12-09
 category: Electrical
+compare: Anchor Roma, Penta, Ziva and Vision
 keywords: anchor roma vs penta which is better, anchor ziva vs penta which is better, anchor penta or roma which is better, anchor roma switch, anchor penta modular switch, anchor switches price, anchor switches review, anchor vs havells switches
 related: legrand-vs-schneider-vs-anchor-vs-gm-modular-switches, electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, home-automation-starter-kit-gurgaon-flat, boq-material-supply-contractors-builders-ncr
 ---
@@ -80,7 +81,7 @@ A typical 3BHK needs 45 to 60 switch modules plus sockets, regulators and heavy-
 1. **Writing only "Anchor" or "Penta".** The list must name the range and variant, for example Roma Classic or Penta Modular, or the quote and the delivery will not match.
 2. **Mixing ranges and variants.** Plates and modules are made as sets. Outside a combination Anchor publishes, such as Roma ASA in Roma Classic plates, do not assume a module from one range will seat in another's plate.
 3. **A light-duty switch on a geyser or AC.** Use a 20A or higher double-pole switch for heavy loads.
-4. **Buying loose pieces on price.** Penta and Roma are high-volume names, which makes them the ones counterfeiters copy. We source Anchor, like Havells, Legrand, Schneider and Polycab, through a network of authorised, top-level distributors, so every box is sealed, genuine and carries the brand warranty.
+4. **Buying loose pieces on price.** Penta and Roma are high-volume names, which makes them the ones counterfeiters copy. We supply Anchor, like Havells, Legrand, Schneider and Polycab, as genuine brands with a GST invoice, so every box is sealed and carries the brand warranty.
 5. **No spare plates.** Keep two or three spare plates in your colour and about five percent extra modules. Finishes get discontinued, and one cracked plate in a colour no longer made can mean changing a whole room.
 
 ## Anchor vs Havells and Legrand at the same tier

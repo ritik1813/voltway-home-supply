@@ -1,9 +1,12 @@
 import { useEffect, useState } from 'react';
 import { WhatsAppIcon } from './icons';
+import { WHATSAPP_URL } from './quoteOptions';
+import { useWaForm } from './waContext';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const openWa = useWaForm();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -32,7 +35,7 @@ export function Header() {
         </a>
         <div className={`nav-links${menuOpen ? ' open' : ''}`}>
           <a href="#products" onClick={() => setMenuOpen(false)}>Products</a>
-          <a href="#packages" onClick={() => setMenuOpen(false)}>Solutions</a>
+          <a href="#solutions" onClick={() => setMenuOpen(false)}>Solutions</a>
           <a href="#process" onClick={() => setMenuOpen(false)}>How It Works</a>
           <a href="#reviews" onClick={() => setMenuOpen(false)}>Reviews</a>
           <a href="#why" onClick={() => setMenuOpen(false)}>Why Us</a>
@@ -40,7 +43,15 @@ export function Header() {
         </div>
         <div className="nav-cta">
           <a href="#quote" className="btn btn-ghost btn-sm">Get a Quote</a>
-          <a href="https://wa.me/919310765871" className="btn btn-primary btn-sm nav-wa-btn">
+          <a
+            href={WHATSAPP_URL}
+            className="btn btn-primary btn-sm nav-wa-btn"
+            data-wa-form
+            onClick={(e) => {
+              e.preventDefault();
+              openWa({ place: 'HDR' });
+            }}
+          >
             <WhatsAppIcon />
             <span className="nav-wa-label">WhatsApp Us</span>
           </a>

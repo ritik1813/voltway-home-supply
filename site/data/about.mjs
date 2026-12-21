@@ -12,7 +12,7 @@ export const about = {
   kicker: 'About us',
   title: 'About JP Pro Supply',
   lede:
-    'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram. Get your whole electrical and plumbing list from one place: genuine major brands, sourced through our wide network of authorised top-level distributors, at competitive market prices, delivered across Gurgaon and Delhi NCR.',
+    'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram. Get your whole electrical and plumbing list from one place: genuine brands with a GST invoice, at competitive market prices. Based in Gurugram, delivering across India.',
   body: `
 ## Who we are
 
@@ -22,7 +22,7 @@ We started from one simple idea. Buying material for one job should not mean vis
 
 ## Our distributor network: genuine brands, competitive market prices
 
-We source through a wide network of authorised, top-level distributors of the major brands: ${brandList}.
+We supply genuine brands with a GST invoice: ${brandList}.
 
 What that means for you:
 
@@ -51,16 +51,16 @@ One supplier, one quotation, one delivery schedule and one GST bill for everythi
 
 1. **Send your list.** A BOQ, an electrician's or plumber's list, or a photo of a handwritten list, on WhatsApp ${business.phoneDisplay}, by email to ${business.email} or through the [quote form](${business.siteUrl}/#quote).
 2. **Get one brand-wise quote** at competitive market prices, usually within a day.
-3. **Confirm and receive.** We deliver to your home, office or site across Gurgaon and NCR, in one go or phase by phase.
+3. **Confirm and receive.** Based in Gurugram, we deliver to your home, office or site anywhere in India, in one go or phase by phase.
 4. **One GST invoice** for the whole order.
 
 ## Why customers choose JP Pro Supply
 
 - Your whole electrical, plumbing and home automation list from one place.
-- Genuine major brands, sourced through authorised top-level distributors.
+- Genuine brands with a GST invoice.
 - Competitive market prices on every item, not just the headline ones.
 - One quote, one delivery and one GST bill instead of three shops.
-- No minimum order: a single flat or a multi-tower project.
+- Orders from ₹50,000: a single flat or a multi-tower project.
 - Electrical and plumbing ranges and finishes matched across the whole job.
 `,
   facts: [
@@ -68,9 +68,9 @@ One supplier, one quotation, one delivery schedule and one GST bill for everythi
     ['What we do', 'One-stop supplier of electrical, plumbing & sanitary and home automation material'],
     ['Based in', `${business.address.streetAddress}, ${business.address.addressLocality}, ${business.address.addressRegion} ${business.address.postalCode}`],
     ['Delivery area', 'Gurgaon, New Gurugram, Manesar, Sohna, Delhi, Noida, Greater Noida, Faridabad and Ghaziabad'],
-    ['Sourcing', 'A wide network of authorised, top-level distributors of the major brands'],
+    ['Sourcing', 'Genuine brands with a GST invoice'],
     ['Brands', brandList],
-    ['Pricing', 'Brand-wise quote against your list at competitive market prices; no minimum order'],
+    ['Pricing', 'Brand-wise quote against your list at competitive market prices; orders from ₹50,000'],
     ['Customers', 'Flat and villa owners, interior designers, architects, contractors, MEP teams, builders, companies and factories'],
     ['Phone / WhatsApp', business.phoneDisplay],
     ['Email', business.email],
@@ -80,11 +80,11 @@ One supplier, one quotation, one delivery schedule and one GST bill for everythi
   faqs: [
     {
       q: 'Who is JP Pro Supply?',
-      a: 'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram. We supply flat owners, interior designers, architects, contractors, builders and businesses across Gurgaon and Delhi NCR, with the whole material list on one quote and one delivery.',
+      a: 'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram. We supply flat owners, interior designers, architects, contractors, builders and businesses across India from our base in Gurugram, with the whole material list on one quote and one delivery.',
     },
     {
       q: 'Is JP Pro Supply a genuine supplier?',
-      a: `Yes. JP Pro Supply is a GST-registered business (GSTIN ${business.gstin}) in Sector 52, Gurugram. Every order comes with a proper GST invoice, and we source through a wide network of authorised, top-level distributors of the major brands.`,
+      a: `Yes. JP Pro Supply is a GST-registered business (GSTIN ${business.gstin}) in Sector 52, Gurugram. Every order is genuine brands with a proper GST invoice.`,
     },
     {
       q: 'Are the products original, with brand warranty?',
@@ -92,7 +92,7 @@ One supplier, one quotation, one delivery schedule and one GST bill for everythi
     },
     {
       q: 'Why buy from JP Pro Supply instead of a local shop?',
-      a: 'You get the whole electrical and plumbing list from one place instead of three shops, genuine major brands through authorised top-level distributors, competitive market prices on every item, and one delivery and one GST bill for everything.',
+      a: 'You get the whole electrical and plumbing list from one place instead of three shops, genuine brands with a GST invoice, competitive market prices on every item, and one delivery and one GST bill for everything.',
     },
     {
       q: 'Which areas does JP Pro Supply deliver to?',

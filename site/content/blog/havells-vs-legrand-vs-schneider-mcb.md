@@ -3,6 +3,7 @@ title: "Havells vs Legrand vs Schneider: which MCB and RCCB brand for a flat in 
 description: "A dealer's comparison of the three switchgear brands most Gurgaon flats are fitted with: Havells, Legrand and Schneider Electric. What actually differs between their MCBs, RCCBs and distribution boards, which is cheaper, where ABB, Siemens and L&T fit, how to spot a fake and which brand to choose for a flat or a project."
 date: 2026-11-15
 category: Electrical
+compare: Havells, Legrand and Schneider
 keywords: havells vs legrand mcb, schneider vs havells mcb which is better, best mcb brand in india, legrand vs schneider mcb, mcb brand comparison price, best rccb brand for home, 6kA vs 10kA mcb, distribution board brand
 related: mcb-rccb-distribution-board-sizing-flat, electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, legrand-vs-schneider-vs-anchor-vs-gm-modular-switches
 ---
@@ -67,7 +68,7 @@ Choosing the brand is the easy half. Getting the ratings, the number of RCCBs an
 
 ## Getting a quote
 
-Send your circuit list or the electrician's DB list. We quote complete kits, board, isolator, RCCBs and MCBs, in Havells, Legrand and Schneider side by side, and deliver across Gurgaon and NCR with a GST invoice naming the brand. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
+Send your circuit list or the electrician's DB list. We quote complete kits, board, isolator, RCCBs and MCBs, in Havells, Legrand and Schneider side by side, and deliver across India from Gurugram with a GST invoice naming the brand. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

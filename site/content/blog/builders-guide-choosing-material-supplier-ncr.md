@@ -87,7 +87,7 @@ A supplier who passes a trial phase on these five points will usually serve the 
 
 ## How we work with builders
 
-JP Pro Supply runs project accounts from Sector 52, Gurugram, for developers and MEP contractors across Gurgaon and NCR: BOQ-matched brand-wise quotes, rates held per confirmed phase, phase-wise dispatch with a named coordinator, no silent substitution, consolidated GST billing on one running account, and electrical, plumbing and home automation under the same account. Details on the [project supply page](/boq-material-supply-contractors-builders-ncr/); how to send a BOQ is covered in [our quoting guide](/blog/how-to-get-boq-quote-electrical-plumbing-supplier/).
+JP Pro Supply runs project accounts from Sector 52, Gurugram, for developers and MEP contractors across India: BOQ-matched brand-wise quotes, rates held per confirmed phase, phase-wise dispatch with a named coordinator, no silent substitution, consolidated GST billing on one running account, and electrical, plumbing and home automation under the same account. Details on the [project supply page](/boq-material-supply-contractors-builders-ncr/); how to send a BOQ is covered in [our quoting guide](/blog/how-to-get-boq-quote-electrical-plumbing-supplier/).
 
 ## Frequently asked questions
 

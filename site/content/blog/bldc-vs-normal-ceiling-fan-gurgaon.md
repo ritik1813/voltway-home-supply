@@ -3,6 +3,7 @@ title: "BLDC vs normal ceiling fan: is the extra cost worth it in Gurgaon?"
 description: "How much electricity a BLDC fan actually saves over a standard induction fan in a Gurgaon home running fans eight months a year, how long the payback takes at Haryana tariffs, the practical differences (remote, regulator, speed, noise) and which brands to buy."
 date: 2026-10-19
 category: Electrical
+compare: BLDC and normal ceiling fans
 keywords: BLDC fan vs normal fan, BLDC fan worth it, ceiling fan electricity consumption, atomberg vs havells fan, BLDC fan price gurgaon, energy saving fan
 related: electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon
 ---
@@ -61,7 +62,7 @@ Atomberg built the category and is still the reference. Havells, Crompton, Orien
 
 BLDC in the three bedrooms and the living room (the fans that run all day and all night), and either BLDC or a good standard fan in the dining and kitchen depending on use and budget. On a fresh wiring job, drop the regulators from the switchboards and keep the fan circuits on their own MCB.
 
-We supply BLDC and standard fans from Atomberg, Havells, Crompton, Orient and Polycab with the rest of the electrical list across Gurgaon and NCR. See the [electrical material supply page](/electrical-material-supplier-gurgaon/) or the [3BHK material list](/blog/electrical-material-list-3bhk-flat-gurgaon/).
+We supply BLDC and standard fans from Atomberg, Havells, Crompton, Orient and Polycab with the rest of the electrical list, delivered across India from Gurugram. See the [electrical material supply page](/electrical-material-supplier-gurgaon/) or the [3BHK material list](/blog/electrical-material-list-3bhk-flat-gurgaon/).
 
 ## Frequently asked questions
 

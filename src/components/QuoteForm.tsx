@@ -1,330 +1,202 @@
-import { useState, type FormEvent } from 'react';
+import { useState, type DragEvent, type FormEvent } from 'react';
+import { ORDER_VALUES, PROJECT_TYPES, waUrl } from './quoteOptions';
 
-const ROLES = ['Flat Owner', 'Contractor / MEP Team', 'Builder / Developer', 'Architect / Designer'];
-
-const WHATSAPP_NUMBER = '919310765871';
-
-const CATEGORIES = [
-  { id: 'Electrical', label: 'Electrical Materials', icon: '⚡' },
-  { id: 'Plumbing', label: 'Plumbing Materials', icon: '🚰' },
-  { id: 'Home Automation', label: 'Home Automation', icon: '🤖' },
-];
-
-interface PrefillState {
-  role?: string;
+export interface QuotePrefill {
+  projectType?: string;
   categories?: string[];
-  ctaText?: string;
   timestamp?: number;
 }
 
-export function QuoteForm({ prefill }: { prefill?: PrefillState }) {
-  const [role, setRole] = useState(ROLES[0]);
-  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
-  const [submitBtnText, setSubmitBtnText] = useState('Get My Quote');
-  const [uploadedFile, setUploadedFile] = useState<File | null>(null);
-  const [filePreview, setFilePreview] = useState<string | null>(null);
-  const [isDragging, setIsDragging] = useState(false);
+const MAX_BYTES = 10 * 1024 * 1024;
+
+// Redesigned 2026-12-19: five fields instead of eight; the uploaded list replaces the long text box.
+// "Get my quote" still opens WhatsApp with the details typed in (the file is attached in the chat).
+export function QuoteForm({ prefill }: { prefill?: QuotePrefill }) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
-  const [scope, setScope] = useState('');
-  const [locality, setLocality] = useState('');
-  const [details, setDetails] = useState('');
+  const [projectType, setProjectType] = useState<string>(PROJECT_TYPES[0].value);
+  const [orderValue, setOrderValue] = useState('');
+  const [site, setSite] = useState('');
+  const [categories, setCategories] = useState<string[]>([]);
+  const [file, setFile] = useState<File | null>(null);
+  const [preview, setPreview] = useState<string | null>(null);
+  const [fileError, setFileError] = useState('');
+  const [dragging, setDragging] = useState(false);
 
-  // Apply a new prefill (from Products / Packages) during render, keyed on its timestamp.
+  // Apply a new prefill (hero buttons, product lists) during render, keyed on its timestamp.
   const [appliedPrefill, setAppliedPrefill] = useState<number | undefined>(undefined);
   if (prefill?.timestamp && prefill.timestamp !== appliedPrefill) {
     setAppliedPrefill(prefill.timestamp);
-    if (prefill.role) setRole(prefill.role);
-    if (prefill.categories) setSelectedCategories(prefill.categories);
-    if (prefill.ctaText) setSubmitBtnText(prefill.ctaText);
+    if (prefill.projectType) setProjectType(prefill.projectType);
+    if (prefill.categories) setCategories(prefill.categories);
   }
 
-  const toggleCategory = (id: string) => {
-    setSelectedCategories((prev) =>
-      prev.includes(id) ? prev.filter((c) => c !== id) : [...prev, id]
-    );
-  };
-
-  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    if (e.target.files && e.target.files.length > 0) {
-      const file = e.target.files[0];
-      setUploadedFile(file);
-      if (file.type.startsWith('image/')) {
-        const reader = new FileReader();
-        reader.onloadend = () => {
-          setFilePreview(reader.result as string);
-        };
-        reader.readAsDataURL(file);
-      } else {
-        setFilePreview(null);
-      }
+  const takeFile = (next: File | undefined) => {
+    if (!next) return;
+    if (next.size > MAX_BYTES) {
+      setFileError('That file is over 10 MB. Send it in the WhatsApp chat instead.');
+      return;
+    }
+    setFileError('');
+    setFile(next);
+    setPreview(null);
+    if (next.type.startsWith('image/')) {
+      const reader = new FileReader();
+      reader.onloadend = () => setPreview(reader.result as string);
+      reader.readAsDataURL(next);
     }
   };
 
-  const handleDragOver = (e: React.DragEvent) => {
+  const onDrop = (e: DragEvent) => {
     e.preventDefault();
-    setIsDragging(true);
+    setDragging(false);
+    takeFile(e.dataTransfer.files?.[0]);
   };
 
-  const handleDragLeave = () => {
-    setIsDragging(false);
-  };
-
-  const handleDrop = (e: React.DragEvent) => {
-    e.preventDefault();
-    setIsDragging(false);
-    if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
-      const file = e.dataTransfer.files[0];
-      setUploadedFile(file);
-      if (file.type.startsWith('image/')) {
-        const reader = new FileReader();
-        reader.onloadend = () => {
-          setFilePreview(reader.result as string);
-        };
-        reader.readAsDataURL(file);
-      } else {
-        setFilePreview(null);
-      }
-    }
-  };
-
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const lines = [
+    const url = waUrl([
       'Hi JP Pro Supply, I would like a quote.',
       '',
       `Name: ${name.trim()}`,
-      `Phone: ${phone.trim()}`,
-      `I am a: ${role}`,
-      `Materials: ${selectedCategories.length > 0 ? selectedCategories.join(', ') : 'Not specified'}`,
-      scope.trim() ? `Project scope: ${scope.trim()}` : null,
-      locality.trim() ? `Site locality: ${locality.trim()}` : null,
-      details.trim() ? `Requirement: ${details.trim()}` : null,
-      uploadedFile ? `I have a file to share (${uploadedFile.name}); I will attach it here in the chat.` : null,
+      `Mobile: ${phone.trim()}`,
+      `Project: ${projectType}`,
+      orderValue && `Approx. order value: ${orderValue}`,
+      site.trim() && `Site location: ${site.trim()}`,
+      categories.length > 0 && `Materials: ${categories.join(', ')}`,
+      file && `I have a file to share (${file.name}); I will attach it here in the chat.`,
       '',
       'Sent from jpprosupply.com',
-    ].filter((line): line is string => line !== null);
-    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
-    // Records the submission (role and categories only, never the name or phone) and adds the reference code.
+    ]);
+    // Records the submission (project type, value band, categories; never the name or phone).
     const tracked = window.jpTrack
       ? window.jpTrack.wa(url, 'FORM', 'quote_form_submit', {
-          role,
-          categories: selectedCategories.join('+') || 'none',
-          has_file: uploadedFile !== null,
+          role: projectType,
+          order_value: orderValue || 'none',
+          categories: categories.join('+') || 'none',
+          has_file: file !== null,
         })
       : url;
     window.open(tracked, '_blank', 'noopener');
   };
 
   return (
-    <section className="quote-section" id="quote">
-      <div className="wrap">
-        <div className="quote-grid">
-          <div className="quote-info">
-            <span className="kicker">Start your project</span>
-            <h2 style={{ fontSize: 'clamp(30px,3.4vw,38px)', marginBottom: '14px' }}>
-              Tell us what you are building.
-            </h2>
-            <p>
-              A single flat, a builder floor or a multi-tower site. We help finalise the complete electrical, plumbing and home automation list, source genuine brands at the best trade rates and deliver in stages to your site. One supplier, start to finish.
-            </p>
+    <section className="quote2" id="quote">
+      <div className="wrap quote2-grid">
+        <div className="quote2-info">
+          <h2>One supplier for every wire, pipe and fitting on your project.</h2>
+          <p className="quote2-sub">Tell us what you&apos;re building. We send a brand-wise quote within 24 hours.</p>
+          <ol className="quote2-steps">
+            <li><span>1</span>Send your details and list</li>
+            <li><span>2</span>Get a brand-wise quote in 24 hours</li>
+            <li><span>3</span>Confirm, and we deliver to your site</li>
+          </ol>
+          <div className="quote2-contact">
+            <a className="quote2-contact-row" href="tel:+919310765871">
+              <span className="quote2-contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" /></svg>
+              </span>
+              <span><strong>Call or WhatsApp</strong>+91 93107 65871</span>
+            </a>
+            <a className="quote2-contact-row" href="mailto:contact@jpprosupply.com">
+              <span className="quote2-contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg>
+              </span>
+              <span><strong>Email</strong>contact@jpprosupply.com</span>
+            </a>
+            <div className="quote2-contact-row">
+              <span className="quote2-contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></svg>
+              </span>
+              <span><strong>Delivery</strong>Across India, from our base in Gurugram</span>
+            </div>
+          </div>
+          <p className="quote2-fine">GSTIN 06CJAPS4363K1ZX · Orders from ₹50,000</p>
+        </div>
 
-            <div style={{ marginTop: '30px' }}>
-              <div className="info-row">
-                <div className="ico">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
-                  </svg>
-                </div>
-                <div>
-                  <strong>Call or WhatsApp</strong>
-                  <span><a href="tel:+919310765871" style={{ color: 'inherit', textDecoration: 'none' }}>+91 93107 65871</a></span>
-                </div>
-              </div>
-              <div className="info-row">
-                <div className="ico">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M4 4h16v16H4V4zM4 8h16M9 4v16" />
-                  </svg>
-                </div>
-                <div>
-                  <strong>Email</strong>
-                  <span><a href="mailto:contact@jpprosupply.com" style={{ color: 'inherit', textDecoration: 'none' }}>contact@jpprosupply.com</a></span>
-                </div>
-              </div>
-              <div className="info-row">
-                <div className="ico">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </div>
-                <div>
-                  <strong>Service area</strong>
-                  <span>Gurgaon, Sohna Road, DLF, New Gurugram &amp; NCR</span>
-                </div>
-              </div>
-              <div className="info-row">
-                <div className="ico">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" />
-                    <path d="M14 2v6h6M8 13h8M8 17h8" />
-                  </svg>
-                </div>
-                <div>
-                  <strong>GSTIN</strong>
-                  <span>06CJAPS4363K1ZX</span>
-                </div>
-              </div>
+        <form className="quote2-form" onSubmit={onSubmit} data-clarity-mask="true">
+          {categories.length > 0 && (
+            <p className="quote2-prefill">
+              Quote for: <strong>{categories.join(', ')}</strong>
+              <button type="button" onClick={() => setCategories([])} aria-label="Clear material category">×</button>
+            </p>
+          )}
+          <div className="qf-row">
+            <div className="qf-field">
+              <label htmlFor="q-name">Your name</label>
+              <input id="q-name" type="text" autoComplete="name" placeholder="Your name" required value={name} onChange={(e) => setName(e.target.value)} />
+            </div>
+            <div className="qf-field">
+              <label htmlFor="q-phone">Mobile number</label>
+              <input id="q-phone" type="tel" autoComplete="tel" inputMode="tel" placeholder="+91" required value={phone} onChange={(e) => setPhone(e.target.value)} />
             </div>
           </div>
 
-          <form className="quote-form" onSubmit={handleSubmit} data-clarity-mask="true">
-            <div className="form-row">
-              <div className="field">
-                <label>Full Name</label>
-                <input type="text" placeholder="Your name" required value={name} onChange={(e) => setName(e.target.value)} />
-              </div>
-              <div className="field">
-                <label>Phone Number</label>
-                <input type="tel" placeholder="+91" required value={phone} onChange={(e) => setPhone(e.target.value)} />
-              </div>
+          <fieldset className="qf-field">
+            <legend>What are you building?</legend>
+            <div className="qf-chips">
+              {PROJECT_TYPES.map((t) => (
+                <label className="qf-chip" key={t.value}>
+                  <input type="radio" name="q-type" value={t.value} checked={projectType === t.value} onChange={() => setProjectType(t.value)} />
+                  <span>{t.label}</span>
+                </label>
+              ))}
             </div>
+          </fieldset>
 
-            <div className="form-row">
-              <div className="field full">
-                <label>I am a...</label>
-                <div className="chip-select">
-                  {ROLES.map((option) => (
-                    <span
-                      key={option}
-                      className={`chip${role === option ? ' active' : ''}`}
-                      onClick={() => setRole(option)}
-                    >
-                      {option}
-                    </span>
-                  ))}
-                </div>
-              </div>
+          <div className="qf-row">
+            <div className="qf-field">
+              <label htmlFor="q-value">Approx. order value</label>
+              <select id="q-value" value={orderValue} onChange={(e) => setOrderValue(e.target.value)}>
+                <option value="">Choose</option>
+                {ORDER_VALUES.map((v) => (
+                  <option key={v}>{v}</option>
+                ))}
+              </select>
             </div>
-
-            <div className="form-row">
-              <div className="field full">
-                <label>Materials Needed (Select all that apply)</label>
-                <div className="chip-select">
-                  {CATEGORIES.map((cat) => {
-                    const isActive = selectedCategories.includes(cat.id);
-                    return (
-                      <span
-                        key={cat.id}
-                        className={`chip chip-category${isActive ? ' active' : ''}`}
-                        onClick={() => toggleCategory(cat.id)}
-                      >
-                        <span className="chip-icon">{cat.icon}</span> {cat.label}
-                      </span>
-                    );
-                  })}
-                </div>
-              </div>
+            <div className="qf-field">
+              <label htmlFor="q-site">Site location</label>
+              <input id="q-site" type="text" placeholder="City and area, e.g. Sector 82, Gurugram" value={site} onChange={(e) => setSite(e.target.value)} />
             </div>
+          </div>
 
-            <div className="form-row">
-              <div className="field">
-                <label>Project Scope / Quantity</label>
-                <input type="text" placeholder="e.g. 3BHK flat, or 40-flat tower Phase 2" value={scope} onChange={(e) => setScope(e.target.value)} />
+          <div className="qf-field">
+            <span className="qf-label" id="q-file-label">Your list, BOQ, drawing or a photo (optional)</span>
+            {file ? (
+              <div className="qf-file">
+                {preview ? <img src={preview} alt="" className="qf-file-thumb" /> : <span className="qf-file-thumb qf-file-thumb--doc">DOC</span>}
+                <span className="qf-file-meta">
+                  <strong>{file.name}</strong>
+                  {(file.size / 1024).toFixed(0)} KB · attach it in the WhatsApp chat
+                </span>
+                <button type="button" className="qf-file-remove" aria-label="Remove file" onClick={() => { setFile(null); setPreview(null); }}>×</button>
               </div>
-              <div className="field">
-                <label>Site Locality</label>
-                <input type="text" placeholder="e.g. Sector 82, Gurgaon" value={locality} onChange={(e) => setLocality(e.target.value)} />
-              </div>
-            </div>
+            ) : (
+              <label
+                htmlFor="q-file"
+                className={`qf-drop${dragging ? ' is-dragging' : ''}`}
+                onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
+                onDragLeave={() => setDragging(false)}
+                onDrop={onDrop}
+              >
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5" /><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" /></svg>
+                <span>Tap to upload · PDF, Excel, Word or photo, up to 10 MB</span>
+              </label>
+            )}
+            <input
+              id="q-file"
+              type="file"
+              className="qf-file-input"
+              aria-labelledby="q-file-label"
+              accept=".pdf,.xls,.xlsx,.csv,.doc,.docx,image/*"
+              onChange={(e) => takeFile(e.target.files?.[0])}
+            />
+            {fileError && <p className="qf-error" role="alert">{fileError}</p>}
+          </div>
 
-            <div className="form-row">
-              <div className="field full">
-                <label>Tell us about the project (or upload your list below)</label>
-                <textarea placeholder="e.g. Complete electrical + plumbing material list or descriptions..." value={details} onChange={(e) => setDetails(e.target.value)}></textarea>
-              </div>
-            </div>
-
-            <div className="form-row">
-              <div className="field full">
-                <label>Attach a list, BOQ, floor plan or photo of a handwritten note (optional)</label>
-                <div
-                  className={`file-upload-zone ${isDragging ? 'dragover' : ''} ${uploadedFile ? 'has-file' : ''}`}
-                  onDragOver={handleDragOver}
-                  onDragLeave={handleDragLeave}
-                  onDrop={handleDrop}
-                >
-                  {!uploadedFile ? (
-                    <>
-                      <input
-                        type="file"
-                        id="file-upload"
-                        className="hidden-file-input"
-                        accept="image/*,application/pdf,.doc,.docx,.xls,.xlsx"
-                        onChange={handleFileChange}
-                      />
-                      <label htmlFor="file-upload" className="file-upload-label">
-                        <div className="upload-icon-container">
-                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                            <polyline points="17 8 12 3 7 8" />
-                            <line x1="12" y1="3" x2="12" y2="15" />
-                          </svg>
-                        </div>
-                        <span className="upload-main-text">Drag & drop your file/image here, or <span className="upload-link">browse</span></span>
-                        <span className="upload-sub-text">PDF, Excel, Word, or Photos of your list (Max 10MB)</span>
-                      </label>
-                    </>
-                  ) : (
-                    <div className="file-upload-preview">
-                      <div className="preview-info">
-                        <div className="preview-thumbnail">
-                          {filePreview ? (
-                            <img src={filePreview} alt="Uploaded preview" className="thumbnail-img" />
-                          ) : (
-                            <div className="document-icon">
-                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                                <polyline points="14 2 14 8 20 8" />
-                                <line x1="16" y1="13" x2="8" y2="13" />
-                                <line x1="16" y1="17" x2="8" y2="17" />
-                                <polyline points="10 9 9 9 8 9" />
-                              </svg>
-                            </div>
-                          )}
-                        </div>
-                        <div className="preview-meta">
-                          <span className="preview-filename">{uploadedFile.name}</span>
-                          <span className="preview-filesize">{(uploadedFile.size / 1024).toFixed(1)} KB</span>
-                        </div>
-                      </div>
-                      <button
-                        type="button"
-                        className="btn-remove-file"
-                        onClick={() => {
-                          setUploadedFile(null);
-                          setFilePreview(null);
-                        }}
-                        aria-label="Remove uploaded file"
-                      >
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                          <line x1="18" y1="6" x2="6" y2="18" />
-                          <line x1="6" y1="6" x2="18" y2="18" />
-                        </svg>
-                      </button>
-                    </div>
-                  )}
-                </div>
-              </div>
-            </div>
-
-            <button type="submit" className="btn btn-primary" style={{ width: '100%' }}>
-              {submitBtnText}
-            </button>
-            <p className="form-note">This opens WhatsApp with your details filled in. We reply within 24 hours on business days, usually much faster, and there is no obligation.</p>
-          </form>
-        </div>
+          <button type="submit" className="btn btn-copper qf-submit">Get my quote</button>
+          <p className="qf-help">Opens WhatsApp with your details filled in. No obligation.</p>
+        </form>
       </div>
     </section>
   );

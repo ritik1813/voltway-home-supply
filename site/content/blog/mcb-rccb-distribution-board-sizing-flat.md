@@ -79,7 +79,7 @@ Counterfeits exist here too, especially for Havells and Schneider. Buy through a
 4. Same brand across the board.
 5. Earth wire to every point and a tested earth at the meter; an RCCB cannot protect a circuit with no earth path.
 
-We quote complete DB kits (board, isolator, RCCBs and MCBs) in Havells, Legrand and Schneider against your circuit list for flats and projects across Gurgaon and NCR. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
+We quote complete DB kits (board, isolator, RCCBs and MCBs) in Havells, Legrand and Schneider against your circuit list for flats and projects across India. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

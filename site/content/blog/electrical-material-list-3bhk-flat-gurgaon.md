@@ -89,7 +89,7 @@ Buy drivers from the same brand as the strip; mismatched drivers are the most co
 
 ## Getting it quoted
 
-Send the list as a photo, an Excel sheet or a WhatsApp message to a dealer and ask for a brand-wise quote at trade rates, not a per-item retail price. At JP Pro Supply we quote full-flat lists for Gurgaon and NCR usually within a day and deliver to the flat in two stages, conduit and wire first, switches, DB and fittings at finishing. Details on the [electrical supply page](/electrical-material-supplier-gurgaon/).
+Send the list as a photo, an Excel sheet or a WhatsApp message to a dealer and ask for a brand-wise quote at trade rates, not a per-item retail price. At JP Pro Supply, based in Gurugram and delivering across India, we quote full-flat lists usually within a day and deliver to the flat in two stages, conduit and wire first, switches, DB and fittings at finishing. Details on the [electrical supply page](/electrical-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

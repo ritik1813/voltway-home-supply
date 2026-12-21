@@ -91,7 +91,7 @@ Concealed diverters need the most care: a leak there means breaking tiles.
 
 **The GST invoice.** Warranty claims are made against the purchase invoice, so it should name the brand, product, size or model and quantity. A cash memo saying "wire 2.5" protects nobody.
 
-**The channel.** This check does most of the work. Stock that comes down the brand's own distribution can be traced to the factory; loose stock from an unknown source cannot, however good the price. That is why we source through a wide network of authorised, top-level distributors of the major brands, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and others. What we deliver is genuine, carries the manufacturer's warranty and is named exactly on the invoice.
+**The channel.** This check does most of the work. Stock that comes down the brand's own distribution can be traced to the factory; loose stock from an unknown source cannot, however good the price. That is why we supply only genuine brands with a GST invoice, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and others. What we deliver is genuine, carries the manufacturer's warranty and is named exactly on the invoice.
 
 ## Delivery-day checklist
 
@@ -114,7 +114,7 @@ Concealed diverters need the most care: a leak there means breaking tiles.
 
 ## Buying genuine material
 
-The simplest way to pass all seven checks is to start with material that was never in doubt. Send us your electrical and plumbing list or BOQ on WhatsApp or through the quote form. We send one quote for the full list at competitive trade rates, deliver it together and bill it on one GST invoice naming every brand, size and model. Because it all comes from authorised distributor stock, the warranty card in each box is backed by the manufacturer. See our [electrical material supply page](/electrical-material-supplier-gurgaon/) and [plumbing material supply page](/plumbing-material-supplier-gurgaon/) for the brands we carry across Gurgaon and NCR.
+The simplest way to pass all seven checks is to start with material that was never in doubt. Send us your electrical and plumbing list or BOQ on WhatsApp or through the quote form. We send one quote for the full list at competitive trade rates, deliver it together and bill it on one GST invoice naming every brand, size and model. Because it all comes from authorised distributor stock, the warranty card in each box is backed by the manufacturer. See our [electrical material supply page](/electrical-material-supplier-gurgaon/) and [plumbing material supply page](/plumbing-material-supplier-gurgaon/) for the brands we carry and deliver across India.
 
 ## Frequently asked questions
 

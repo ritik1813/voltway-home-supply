@@ -62,7 +62,7 @@ To get clean quotes against it:
 4. On a running site, stay with the make already installed so spares fit what is on the wall.
 5. If your QA team needs manufacturer test certificates for cable drums, ask at the time of ordering.
 
-We buy through a wide network of authorised, top-level distributors of the major brands, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and others. What reaches your store is genuine, carries the brand's warranty and matches the make your approved list asks for.
+We supply genuine brands with a GST invoice, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and others. What reaches your store is genuine, carries the brand's warranty and matches the make your approved list asks for.
 
 ## Vendor registration: what your purchase team will ask for
 
@@ -83,7 +83,7 @@ A clean PO should carry the quote reference; each item with make, size, quantity
 
 For a fit-out, deliveries follow the work: cable, trays, conduit and plumbing rough-in material first; DBs, lighting, sockets, sanitaryware and CP fittings at finishing. For maintenance, many sites keep an open PO and call off against it. Either way, each dispatch should carry its own GST invoice quoting the PO number, a delivery challan your store can match to its GRN, and an e-way bill where the consignment needs one. Delivery dates and any credit period are agreed per order.
 
-We deliver across [Manesar and IMT Manesar](/service-areas/manesar/), Udyog Vihar, Sohna Road and the rest of Gurgaon and NCR from Sector 52.
+Based in Sector 52, Gurugram, we deliver to [Manesar and IMT Manesar](/service-areas/manesar/), Udyog Vihar, Sohna Road and sites across India.
 
 ## Keep a maintenance spares list
 

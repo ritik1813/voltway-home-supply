@@ -47,7 +47,7 @@ The honest exception is the single specialist item: a particular imported fittin
 
 Put everything you need, electrical, plumbing and sanitary, and any smart devices, into one list and send it to one supplier. If the supplier only stocks one category and resells the other, you will see it in the quote: the weaker category will be thin on brands and slow to answer questions. Ask which brands they carry directly in each.
 
-At JP Pro Supply this is the whole model: one list in, one brand-wise quote out, one or two deliveries anywhere in Gurgaon and NCR. Our [one-stop BOQ supply page](/boq-material-supply-contractors-builders-ncr/) describes how project accounts run, and the [electrical](/electrical-material-supplier-gurgaon/), [plumbing](/plumbing-material-supplier-gurgaon/) and [home automation](/home-automation-supplier-gurgaon/) pages list what we stock in each.
+At JP Pro Supply this is the whole model: one list in, one brand-wise quote out, one or two deliveries anywhere in India. Our [one-stop BOQ supply page](/boq-material-supply-contractors-builders-ncr/) describes how project accounts run, and the [electrical](/electrical-material-supplier-gurgaon/), [plumbing](/plumbing-material-supplier-gurgaon/) and [home automation](/home-automation-supplier-gurgaon/) pages list what we stock in each.
 
 ## Frequently asked questions
 

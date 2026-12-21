@@ -3,6 +3,7 @@ title: "FR vs FRLS vs HRFR vs HFFR wire: which grade should you buy for a flat i
 description: "A dealer's plain-language comparison of the four house-wire grades sold in India: what FR, FRLS, HRFR and HFFR (LSZH) each mean, how they behave in a fire, which costs more, what Polycab, Havells and Finolex call them, and which grade suits a high-rise flat, a builder floor or a project."
 date: 2026-11-15
 category: Electrical
+compare: FR, FRLS, HRFR and HFFR wire
 keywords: FR vs FRLS wire, FRLS vs HRFR, HRFR vs FRLS which is better, HFFR wire, LSZH wire for home, best wire grade for house wiring, which wire is best for flat, FR FRLS price difference
 related: polycab-vs-havells-vs-finolex-house-wire, electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, mcb-rccb-distribution-board-sizing-flat
 ---
@@ -85,7 +86,7 @@ Whatever you choose, keep one brand and one grade across all sizes in the flat, 
 
 ## Getting a quote
 
-Send your wire list with sizes, quantities, brand and grade, or ask us to quote FR, FRLS and HFFR side by side so you can see the real difference on your own quantities. We supply Polycab, Havells and Finolex across Gurgaon and NCR with a GST invoice that names the brand and grade. See the [electrical material supply page](/electrical-material-supplier-gurgaon/) and the [3BHK electrical material list](/blog/electrical-material-list-3bhk-flat-gurgaon/) for sizes.
+Send your wire list with sizes, quantities, brand and grade, or ask us to quote FR, FRLS and HFFR side by side so you can see the real difference on your own quantities. We supply Polycab, Havells and Finolex across India from Gurugram with a GST invoice that names the brand and grade. See the [electrical material supply page](/electrical-material-supplier-gurgaon/) and the [3BHK electrical material list](/blog/electrical-material-list-3bhk-flat-gurgaon/) for sizes.
 
 ## Frequently asked questions
 

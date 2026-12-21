@@ -3,6 +3,7 @@ title: "Jaquar vs Cera vs Hindware vs Kohler: which bathroom fittings should you
 description: "A dealer's comparison of the four bath-fitting brands most Gurgaon homes are fitted with: Jaquar, Cera, Hindware and Kohler, with a note on Grohe. Taps, showers and sanitaryware compared on price, range, spares and service, the decisions you must make before tiling and which brand suits a flat, a rental or a premium bathroom."
 date: 2026-11-15
 category: Plumbing
+compare: Jaquar, Cera, Hindware and Kohler
 keywords: jaquar vs cera, jaquar vs hindware which is better, jaquar vs kohler, cera vs hindware sanitaryware, best bathroom fittings brand in india, bathroom fittings price comparison, best cp fittings brand, jaquar vs grohe
 related: bathroom-renovation-plumbing-material-checklist, plumbing-material-supplier-gurgaon, astral-vs-ashirvad-vs-supreme-cpvc-pipes, cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats
 ---
@@ -83,7 +84,7 @@ Copies of popular tap designs are common in NCR markets. Genuine pieces come in 
 
 ## Getting a quote
 
-Send your fittings list, or simply the number of bathrooms with what each needs, and tell us the budget per bathroom. We quote Jaquar, Cera, Hindware, Kohler and Grohe side by side, split into concealed items needed now and finishing items needed later, and deliver across Gurgaon and NCR. Pipes for the same job are compared in [Astral vs Ashirvad vs Supreme](/blog/astral-vs-ashirvad-vs-supreme-cpvc-pipes/). See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/).
+Send your fittings list, or simply the number of bathrooms with what each needs, and tell us the budget per bathroom. We quote Jaquar, Cera, Hindware, Kohler and Grohe side by side, split into concealed items needed now and finishing items needed later, and deliver across India from Gurugram. Pipes for the same job are compared in [Astral vs Ashirvad vs Supreme](/blog/astral-vs-ashirvad-vs-supreme-cpvc-pipes/). See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

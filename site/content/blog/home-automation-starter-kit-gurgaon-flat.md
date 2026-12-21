@@ -70,7 +70,7 @@ Most entry-level devices are Wi-Fi and need no hub. Zigbee devices need a hub bu
 
 ## Buying
 
-Buy the automation devices together with the switches, boxes and wire so the module counts, box depths and neutrals are checked before anything is installed. We supply smart switches, locks, VDPs, sensors and lighting alongside the electrical list across Gurgaon and NCR; see the [home automation supply page](/home-automation-supplier-gurgaon/).
+Buy the automation devices together with the switches, boxes and wire so the module counts, box depths and neutrals are checked before anything is installed. We supply smart switches, locks, VDPs, sensors and lighting alongside the electrical list, delivered across India from Gurugram; see the [home automation supply page](/home-automation-supplier-gurgaon/).
 
 ## Frequently asked questions
 

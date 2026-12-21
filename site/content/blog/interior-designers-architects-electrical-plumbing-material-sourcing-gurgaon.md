@@ -114,7 +114,7 @@ With several sites open, you want one named person at the supplier who knows all
 
 ## Working with JP Pro Supply
 
-We supply interior designers, architects and turnkey firms across Gurgaon and NCR from Sector 52, Gurugram. Your whole electrical, lighting, plumbing, sanitaryware and automation schedule comes back as one brand-wise quote at competitive trade rates, with deliveries phased to each site's programme and GST billing per site. We buy through a wide network of authorised, top-level distributors of the major brands, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware and Hindware, so what reaches your site is genuine and carries the brand warranty. How project accounts run is on our [project supply page](/boq-material-supply-contractors-builders-ncr/).
+We supply interior designers, architects and turnkey firms across India from Sector 52, Gurugram. Your whole electrical, lighting, plumbing, sanitaryware and automation schedule comes back as one brand-wise quote at competitive trade rates, with deliveries phased to each site's programme and GST billing per site. We supply genuine brands with a GST invoice, including Polycab, Havells, Legrand, Schneider, Jaquar, Parryware and Hindware, so what reaches your site carries the brand warranty. How project accounts run is on our [project supply page](/boq-material-supply-contractors-builders-ncr/).
 
 Send the schedule on WhatsApp to +91 93107 65871, email it to contact@jpprosupply.com, or use the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote). A clear schedule for one flat is usually quoted within one working day; larger multi-site schedules take a little longer.
 

@@ -63,7 +63,7 @@ Everything above, plus: ask about a running account across phases, consolidated 
 
 ## Sending us a BOQ
 
-WhatsApp the list to +91 93107 65871, email it to contact@jpprosupply.com, or use the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote). A brand-wise quote for a flat or site anywhere in Gurgaon and NCR usually comes back within one working day.
+WhatsApp the list to +91 93107 65871, email it to contact@jpprosupply.com, or use the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote). A brand-wise quote for a flat or site anywhere in India usually comes back within one working day.
 
 ## Frequently asked questions
 

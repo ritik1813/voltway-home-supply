@@ -33,15 +33,15 @@ export const business = {
     },
   ],
   description:
-    'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram, supplying flat owners, interior designers, architects, contractors, MEP teams, builders and businesses across Gurgaon, Delhi NCR, Noida, Faridabad and Ghaziabad. We source through a wide network of authorised, top-level distributors of the major brands, so customers get genuine material at competitive market prices. Customers send one BOQ or material list and get one brand-wise quote and one delivery to site, instead of collecting quotes from separate electrical and sanitary shops.',
+    'JP Pro Supply is a one-stop electrical, plumbing and home automation material supplier based in Sector 52, Gurugram, supplying flat owners, interior designers, architects, contractors, MEP teams, builders and businesses, delivering across India. We supply genuine brands with a GST invoice at competitive market prices. Customers send one BOQ or material list and get one brand-wise quote and one delivery to site, instead of collecting quotes from separate electrical and sanitary shops.',
   shortDescription:
-    'Your whole electrical, plumbing and home automation list from one place: one quote, one delivery, one GST bill, across Gurgaon and NCR.',
+    'Your whole electrical, plumbing and home automation list from one place: one quote, one delivery, one GST bill. Based in Gurugram, delivering across India.',
   usp:
-    'Everything for a flat, office or site from one supplier: electrical, plumbing and sanitary, and home automation on a single quote, a single delivery and a single GST invoice. We buy through a wide network of authorised, top-level distributors of the major brands, which keeps material genuine and prices competitive. Customers come to us because they no longer have to visit or chase an electrical shop, a sanitary shop and an automation vendor separately.',
-  // Sourcing claim agreed with the owner (2026-12-09): the authorised top-level distributors are the
-  // network JP Pro Supply buys through. Never word it as JP Pro Supply being a brand's authorised dealer.
+    'Everything for a flat, office or site from one supplier: electrical, plumbing and sanitary, and home automation on a single quote, a single delivery and a single GST invoice. We supply genuine brands with a GST invoice at competitive prices. Customers come to us because they no longer have to visit or chase an electrical shop, a sanitary shop and an automation vendor separately.',
+  // Sourcing wording (owner request 2026-12-19): 'genuine brands with a GST invoice' replaces the 2026-12-09
+  // 'network of authorised top-level distributors'. Never word it as JP Pro Supply being a brand's authorised dealer.
   sourcing:
-    'We source through a wide network of authorised, top-level distributors of Polycab, Havells, Legrand, Schneider Electric, Jaquar, Parryware, Hindware and the other major brands we supply, so every item is genuine, carries the brand warranty and comes at a competitive market price.',
+    'We supply genuine Polycab, Havells, Legrand, Schneider Electric, Jaquar, Parryware, Hindware and the other major brands with a GST invoice, so every item carries the brand warranty and comes at a competitive market price.',
   areaServed: [
     'Gurugram',
     'Gurgaon',
@@ -84,7 +84,7 @@ export const business = {
 export const faqs = [
   {
     q: 'Is there a minimum order size?',
-    a: 'No. We supply for a single flat as well as full projects. Pricing is quoted against your actual material list either way.',
+    a: 'Yes, orders start from ₹50,000. Above that, we supply anything from a single flat to a full project, quoted against your actual material list.',
   },
   {
     q: 'Can you supply across multiple towers or phases under one account?',
@@ -96,7 +96,7 @@ export const faqs = [
   },
   {
     q: 'Do you deliver outside Gurgaon?',
-    a: 'Our standard dispatch covers Gurgaon and NCR, including Delhi, Noida, Faridabad and Ghaziabad. For larger project orders we also ship select material further. Confirm with us at the quoting stage.',
+    a: 'Yes. We are based in Gurugram and deliver across India. Gurgaon, Delhi, Noida, Faridabad and Ghaziabad get our standard local dispatch; for sites further away, confirm timing with us at the quoting stage.',
   },
 ];
 

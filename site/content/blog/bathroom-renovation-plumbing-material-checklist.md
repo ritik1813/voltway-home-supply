@@ -73,7 +73,7 @@ Wall-hung with concealed cistern looks cleaner and is easier to mop under, but n
 
 ## Ordering
 
-Send the full list in two parts, concealed and finishing, with the CP and sanitaryware series named. A dealer should quote it as one and dispatch it in two lots timed to the plumber. At JP Pro Supply we do exactly that for bathrooms across Gurgaon and NCR; see the [plumbing and sanitary supply page](/plumbing-material-supplier-gurgaon/).
+Send the full list in two parts, concealed and finishing, with the CP and sanitaryware series named. A dealer should quote it as one and dispatch it in two lots timed to the plumber. At JP Pro Supply we do exactly that for bathrooms across India from our base in Gurugram; see the [plumbing and sanitary supply page](/plumbing-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

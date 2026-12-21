@@ -4,6 +4,7 @@ description: "A dealer's comparison of the four modular switch brands Gurgaon el
 date: 2026-11-15
 updated: 2026-12-09
 category: Electrical
+compare: Legrand, Schneider, Anchor and GM
 keywords: legrand vs schneider switches, anchor roma vs legrand, best modular switches in india, legrand vs anchor which is better, gm modular vs anchor, modular switches price comparison, modular switches for 3bhk, switch brand comparison
 related: electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, fr-vs-frls-vs-hrfr-vs-hffr-house-wire, havells-vs-legrand-vs-schneider-mcb
 ---
@@ -76,7 +77,7 @@ A typical 3BHK needs 45 to 60 switch modules for lights, fans and exhausts, plus
 
 ## Getting a quote
 
-Send the module list, or the electrician's rough list and the flat's layout, and tell us the tier you are considering. We quote Anchor, Legrand, Schneider and GM side by side against the same list, so you can see what the step up to the next tier really costs on your flat, and we deliver across Gurgaon and NCR. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
+Send the module list, or the electrician's rough list and the flat's layout, and tell us the tier you are considering. We quote Anchor, Legrand, Schneider and GM side by side against the same list, so you can see what the step up to the next tier really costs on your flat, and we deliver across India from Gurugram. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

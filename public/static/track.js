@@ -125,6 +125,8 @@
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
+    // Links that open the WhatsApp details form are counted by jpTrack.wa() when the form is sent.
+    if (a.hasAttribute('data-wa-form') && window.jpWaFormReady) return;
     var href = a.getAttribute('href') || '';
     var place = placeOf(a);
     if (/(^|\/\/)(wa\.me|api\.whatsapp\.com)\//.test(href)) {

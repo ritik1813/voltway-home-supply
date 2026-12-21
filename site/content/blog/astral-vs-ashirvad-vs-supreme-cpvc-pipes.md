@@ -3,6 +3,7 @@ title: "Astral vs Ashirvad vs Supreme: which CPVC pipe brand should you buy in G
 description: "A dealer's comparison of the three CPVC pipe brands Gurgaon plumbers ask for most: Astral, Ashirvad and Supreme. What actually differs, which is cheaper, where Prince and Finolex fit, why mixing brands causes leaks, how to check a genuine pipe and which to choose for a flat, a builder floor or a project."
 date: 2026-11-15
 category: Plumbing
+compare: Astral, Ashirvad and Supreme
 keywords: astral vs ashirvad cpvc, astral vs supreme cpvc pipe, ashirvad vs supreme which is better, best cpvc pipe brand in india, cpvc pipe price comparison, astral vs ashirvad which is better, cpvc pipe for bathroom gurgaon, flowguard plus cpvc
 related: cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats, plumbing-material-supplier-gurgaon, bathroom-renovation-plumbing-material-checklist, jaquar-vs-cera-vs-hindware-vs-kohler-bathroom-fittings
 ---
@@ -86,7 +87,7 @@ Most complaints that reach us as "the pipe failed" turn out to be joints. Whiche
 
 ## Getting a quote
 
-Send the plumber's pipe-and-fittings list with sizes and class. We quote Astral, Ashirvad and Supreme side by side against the same list and deliver across Gurgaon and NCR with a GST invoice naming the brand and class. See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) and, for the taps and sanitaryware that follow, our [bath fittings brand comparison](/blog/jaquar-vs-cera-vs-hindware-vs-kohler-bathroom-fittings/).
+Send the plumber's pipe-and-fittings list with sizes and class. We quote Astral, Ashirvad and Supreme side by side against the same list and deliver across India from Gurugram with a GST invoice naming the brand and class. See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) and, for the taps and sanitaryware that follow, our [bath fittings brand comparison](/blog/jaquar-vs-cera-vs-hindware-vs-kohler-bathroom-fittings/).
 
 ## Frequently asked questions
 

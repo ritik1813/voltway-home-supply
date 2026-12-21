@@ -4,6 +4,7 @@ description: "A dealer's comparison of the three house-wire brands most Gurgaon 
 date: 2026-10-19
 updated: 2026-12-09
 category: Electrical
+compare: Polycab, Havells and Finolex
 keywords: polycab vs havells wire, finolex vs polycab, best house wire brand india, FR vs FRLS wire, house wiring wire gurgaon, fake wire check
 related: fr-vs-frls-vs-hrfr-vs-hffr-house-wire, electrical-material-supplier-gurgaon, electrical-material-list-3bhk-flat-gurgaon, mcb-rccb-distribution-board-sizing-flat
 ---
@@ -64,7 +65,7 @@ Covered in detail in our [3BHK electrical material list](/blog/electrical-materi
 
 ## Getting a quote
 
-Send your wire list with brand and grade, or ask for all three brands quoted side by side. We stock Polycab, Havells and Finolex in FR and FRLS across standard sizes and deliver across Gurgaon and NCR. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
+Send your wire list with brand and grade, or ask for all three brands quoted side by side. We stock Polycab, Havells and Finolex in FR and FRLS across standard sizes and deliver across India from Gurugram. See the [electrical material supply page](/electrical-material-supplier-gurgaon/).
 
 ## Frequently asked questions
 

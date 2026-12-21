@@ -11,7 +11,7 @@ Pick your area below for local notes, or send your material list straight away o
 
 const gurgaonFaq = (name) => [
   { q: `How quickly can you deliver material to ${name}?`, a: `Stocked electrical and plumbing items usually reach ${name} the next working day after you confirm the quote. Project orders are dispatched phase-wise to your schedule.` },
-  { q: `Is there a minimum order for delivery to ${name}?`, a: 'No. A single bathroom or one room’s wiring is quoted and delivered the same way as a full site BOQ.' },
+  { q: `Is there a minimum order for delivery to ${name}?`, a: 'Yes, orders start from ₹50,000. Above that, a single flat is quoted and delivered the same way as a full site BOQ.' },
   { q: `Can I visit or do I send the list on WhatsApp?`, a: 'Most customers send the list on WhatsApp, email or the quote form and receive a brand-wise quote within a day. You are welcome to coordinate a visit to our Sector 52 base as well.' },
 ];
 const ncrFaq = (name) => [

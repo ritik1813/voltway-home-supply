@@ -3,6 +3,7 @@ title: "Hindware vs Parryware vs Cera vs Jaquar sanitaryware: before you buy"
 description: "Hindware vs Parryware vs Cera vs Jaquar sanitaryware compared tier by tier: WCs, concealed cisterns, basins, warranty, and the trap check to do before ordering."
 date: 2026-12-09
 category: Plumbing
+compare: Hindware, Parryware, Cera and Jaquar
 keywords: hindware vs parryware, cera vs hindware, parryware vs cera, essco vs hindware which is better, jaquar vs hindware wc, best sanitaryware brand in india, wall hung vs floor mounted wc, concealed cistern for wall hung wc, s trap vs p trap wc
 related: jaquar-vs-cera-vs-hindware-vs-kohler-bathroom-fittings, bathroom-renovation-plumbing-material-checklist, plumbing-material-supplier-gurgaon, boq-material-supply-contractors-builders-ncr, astral-vs-ashirvad-vs-supreme-cpvc-pipes
 ---
@@ -81,7 +82,7 @@ Brands can be mixed if these match; Essco's wall-hung WC data sheets, for instan
 
 Ceramic carries the longest cover. Hindware and Cera both state ten years on ceramic for residential use and five for commercial; Jaquar lists ten years on the ceramic body. Parts that wear carry less: Hindware gives two years on cistern internals and one year on seat covers, flush plates and electronic parts. Read the card in the box and register the product.
 
-A claim needs the warranty card and the original invoice naming the model. Genuine pieces come in branded packing with the model code, MRP label and warranty card. We buy through a wide network of authorised, top-level distributors of Hindware, Parryware, Cera, Jaquar and the other major brands, so every piece is genuine stock with the brand's warranty.
+A claim needs the warranty card and the original invoice naming the model. Genuine pieces come in branded packing with the model code, MRP label and warranty card. We supply Hindware, Parryware, Cera, Jaquar and the other major brands as genuine stock, with a GST invoice and the brand's warranty.
 
 ## Which to choose
 
@@ -92,7 +93,7 @@ A claim needs the warranty card and the original invoice naming the model. Genui
 
 ## Getting a quote
 
-Send your sanitaryware list, or the number of bathrooms and what each needs, with the trap type and distance for every WC. We quote Hindware, Parryware, Cera, Jaquar and Essco side by side at competitive trade rates, with cisterns and frames listed for the plumbing stage and pans, basins and seats for finishing. Pipes, CP fittings and wiring can go on the same quote and bill. Our [bathroom renovation checklist](/blog/bathroom-renovation-plumbing-material-checklist/) lists every item in order, and the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) covers delivery across Gurgaon and NCR.
+Send your sanitaryware list, or the number of bathrooms and what each needs, with the trap type and distance for every WC. We quote Hindware, Parryware, Cera, Jaquar and Essco side by side at competitive trade rates, with cisterns and frames listed for the plumbing stage and pans, basins and seats for finishing. Pipes, CP fittings and wiring can go on the same quote and bill. Our [bathroom renovation checklist](/blog/bathroom-renovation-plumbing-material-checklist/) lists every item in order, and the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) covers delivery across India from Gurugram.
 
 ## Frequently asked questions
 

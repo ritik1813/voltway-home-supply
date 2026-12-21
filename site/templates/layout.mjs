@@ -15,21 +15,21 @@ const nav = [
 ];
 
 // The owner's sales message (2026-12-09): the whole list from one place, genuine major brands through
-// a wide network of authorised top-level distributors, competitive market prices. Six wordings rotate
+// genuine brands with a GST invoice, competitive market prices (wording changed 2026-12-19, owner request). Six wordings rotate
 // across pages so the same sentence is not repeated verbatim on every page.
 const CTA_VARIANTS = [
   ['Your whole electrical and plumbing list, from one place.',
-    'Genuine Polycab, Havells, Legrand, Schneider, Jaquar, Parryware and Hindware material, sourced through our wide network of authorised top-level distributors, at competitive market prices. One quote, one delivery, one GST bill.'],
+    'Genuine Polycab, Havells, Legrand, Schneider, Jaquar, Parryware and Hindware material with a GST invoice, at competitive market prices. One quote, one delivery, one GST bill.'],
   ['Send your BOQ or material list. Get a brand-wise quote.',
-    'We buy through authorised top-level distributors of the major brands, so you get genuine material at competitive market prices, all from one place, delivered across Gurgaon and NCR, usually within a day.'],
+    'Genuine brands with a GST invoice, at competitive market prices, all from one place. Based in Gurugram, delivering across India.'],
   ['Every electrical and plumbing item. One supplier. Competitive market prices.',
-    'From wire, switches and MCBs to CPVC pipes, bath fittings and sanitaryware: one quote for the complete list, genuine brands through our network of authorised distributors, one delivery to your site.'],
+    'From wire, switches and MCBs to CPVC pipes, bath fittings and sanitaryware: one quote for the complete list, genuine brands with a GST invoice, one delivery to your site.'],
   ['Stop chasing three shops for one project.',
-    'Get the whole electrical, plumbing and home automation list from one place. Our wide network of authorised top-level distributors means genuine major brands at competitive market prices.'],
+    'Get the whole electrical, plumbing and home automation list from one place. Genuine brands with a GST invoice, at competitive market prices.'],
   ['Genuine major brands at competitive market prices.',
-    'Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and more, sourced through authorised top-level distributors. Send your list once and get one brand-wise quote for everything.'],
+    'Polycab, Havells, Legrand, Schneider, Jaquar, Parryware, Hindware and more: genuine brands with a GST invoice. Send your list once and get one brand-wise quote for everything.'],
   ['One place for the complete material list.',
-    'Flat, office, factory or full project: we quote every electrical and plumbing item on your list at competitive market prices, supplied genuine through our network of authorised top-level distributors.'],
+    'Flat, office, factory or full project: we quote every electrical and plumbing item on your list at competitive market prices: genuine brands with a GST invoice.'],
 ];
 
 function pick(list, key) {
@@ -50,6 +50,11 @@ export function trackingTags() {
   ].join('\n');
 }
 
+// The WhatsApp details form for generated pages (the home page has the React version).
+export function pageScripts() {
+  return '<script defer src="/static/wa-form.js"></script>';
+}
+
 export function ctaBand(context) {
   const msg = `Hi JP Pro Supply, I'm reading your page on ${context}. I'd like a quote for my material list.`;
   const [heading, text] = pick(CTA_VARIANTS, context);
@@ -64,6 +69,21 @@ export function ctaBand(context) {
     <a class="btn btn-primary" href="${business.siteUrl}/#quote">Request a quote on jpprosupply.com</a>
   </div>
 </section>`;
+}
+
+// Copper quote box inside blog posts (2026-12-19): after the comparison table, and in place of the
+// "Getting a quote" paragraph. The button is a plain WhatsApp link that /static/wa-form.js turns into
+// the short details form; without the script it still opens WhatsApp with a sensible message.
+export function quoteBox({ title = '', html, place, intro, button }) {
+  const msg = `Hi JP Pro Supply, ${intro}`;
+  return `
+<div class="quote-box" data-track="${place}">
+  <div class="quote-box-copy">
+    ${title ? `<p class="quote-box-title">${esc(title)}</p>` : ''}
+    ${html}
+  </div>
+  <a class="btn quote-box-btn" href="${waLink(msg)}" rel="noopener" data-wa-form data-wa-intro="${esc(intro)}">${WA_ICON} ${esc(button)}</a>
+</div>`;
 }
 
 export function faqBlock(faqs = []) {
@@ -99,7 +119,7 @@ export function sidebar({ related = [], context }) {
 <aside class="sidebar" data-track="SIDE">
   <div class="card">
     <h3>Get a quote</h3>
-    <p class="nap">Send your material list or BOQ. Brand-wise quote at trade rates, delivery across Gurgaon &amp; NCR.</p>
+    <p class="nap">Send your material list or BOQ. Brand-wise quote at trade rates. Based in Gurugram, delivering across India.</p>
     <a class="btn btn-wa" href="${waLink(msg)}" rel="noopener">${WA_ICON} WhatsApp us</a>
     <a class="btn btn-ghost" href="${business.siteUrl}/#quote">Quote form on jpprosupply.com</a>
   </div>
@@ -107,7 +127,7 @@ export function sidebar({ related = [], context }) {
     <h3>Why JP Pro Supply</h3>
     <ul>
       <li><strong>Everything in one place:</strong> electrical, plumbing &amp; sanitary and home automation on one quote.</li>
-      <li><strong>Genuine major brands</strong> through a wide network of authorised top-level distributors.</li>
+      <li><strong>Genuine brands</strong> with a GST invoice.</li>
       <li><strong>Competitive market prices</strong> on the full list, one GST bill.</li>
     </ul>
     <a href="/about/">About JP Pro Supply</a>
@@ -159,6 +179,7 @@ ${modifiedTime ? `<meta property="article:modified_time" content="${modifiedTime
 <link rel="stylesheet" href="/static/pages.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${trackingTags()}
+${pageScripts()}
 </head>
 <body>
 <header class="site-header">

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRightIcon, WhatsAppIcon } from './icons';
+import { useWaForm } from './waContext';
 
 const WA_NUMBER = '919310765871';
 
@@ -246,6 +247,7 @@ interface ProductsProps {
 
 export function Products({ onSelectCategory }: ProductsProps) {
   const [openId, setOpenId] = useState<string | null>(null);
+  const openWa = useWaForm();
   const panelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -302,7 +304,15 @@ export function Products({ onSelectCategory }: ProductsProps) {
                 <p className="prod-brands">Brands we source: {openCategory.brands}</p>
               </div>
               <div className="prod-panel-cta">
-                <a href={waLink(openCategory.title)} className="btn btn-primary btn-sm">
+                <a
+                  href={waLink(openCategory.title)}
+                  className="btn btn-primary btn-sm"
+                  data-wa-form
+                  onClick={(e) => {
+                    e.preventDefault();
+                    openWa({ place: 'PROD', intro: `I need a quote for ${openCategory.title}.` });
+                  }}
+                >
                   <WhatsAppIcon />
                   Discuss this category on WhatsApp
                 </a>

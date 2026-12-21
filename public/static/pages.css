@@ -137,6 +137,44 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 .float-wa svg { width: 28px; height: 28px; }
 .float-wa:hover, .float-wa:focus-visible { color: #fff; transform: translateY(-2px) scale(1.05); box-shadow: 0 10px 26px rgba(11,27,43,.28); }
 
+/* Copper quote box in blog posts (after the comparison table, and the 'Getting a quote' paragraph). */
+.quote-box { margin: 28px 0 32px; background: var(--copper); color: var(--navy); border-radius: 16px; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; box-shadow: 0 10px 26px -14px rgba(168,95,31,.6); }
+.quote-box-copy { flex: 1 1 340px; min-width: 0; }
+.quote-box-copy p { margin: 0; font-size: 16px; line-height: 1.55; }
+.quote-box-copy p + p { margin-top: 6px; }
+.quote-box .quote-box-title { font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 21px; line-height: 1.25; margin-bottom: 6px; }
+.quote-box a:not(.btn) { color: var(--navy); font-weight: 600; }
+.quote-box a:not(.btn):hover { color: #fff; }
+.quote-box-btn { background: #fff; color: var(--navy); font-weight: 700; min-height: 50px; padding: 12px 20px; border-radius: 10px; flex: none; }
+.quote-box-btn svg { width: 20px; height: 20px; color: #128C4A; }
+.quote-box-btn:hover { background: #F4FAF6; color: var(--navy); }
+
+/* WhatsApp details form (wa-form.js), same look as the home page version. */
+.wa-dialog { border: 0; padding: 0; margin: auto; border-radius: 18px; width: min(480px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); background: #fff; color: var(--ink); box-shadow: 0 20px 48px -12px rgba(11,27,43,.3); overflow: auto; font-size: 16px; line-height: 1.5; }
+.wa-dialog::backdrop { background: rgba(11,27,43,.6); }
+.wa-dialog-body { padding: 22px 24px 18px; display: grid; gap: 16px; }
+.wa-dialog-head { display: flex; gap: 12px; align-items: flex-start; }
+.wa-dialog-head > div { flex: 1; min-width: 0; }
+.wa-dialog-icon { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #25D366; color: #fff; display: inline-flex; align-items: center; justify-content: center; }
+.wa-dialog-head h2 { font-size: 20px; margin: 2px 0; }
+.wa-dialog-head p { font-size: 14px; color: var(--slate); margin: 0; line-height: 1.45; }
+.wa-dialog-close { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--paper-2); font-size: 22px; line-height: 1; cursor: pointer; color: var(--navy); }
+.qf-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.qf-field { min-width: 0; border: 0; margin: 0; padding: 0; }
+.qf-field > label, .qf-field > legend { display: block; font-size: 14px; font-weight: 600; color: #2A3440; margin: 0 0 6px; padding: 0; }
+.qf-field input[type=text], .qf-field select { width: 100%; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #C3CAD2; border-radius: 8px; background: #fff; color: var(--ink); min-height: 48px; }
+.qf-field input:focus, .qf-field select:focus { outline: 2px solid var(--copper); outline-offset: 1px; border-color: var(--copper); }
+.qf-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.qf-chip { position: relative; display: inline-flex; cursor: pointer; }
+.qf-chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.qf-chip span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1px solid #C3CAD2; border-radius: 999px; background: #fff; font-size: 15px; font-weight: 600; color: var(--navy); }
+.qf-chip:hover span { border-color: var(--navy); }
+.qf-chip input:checked + span { background: var(--navy); border-color: var(--navy); color: #fff; }
+.qf-chip input:focus-visible + span { outline: 2px solid var(--copper); outline-offset: 2px; }
+.qf-wa-btn { width: 100%; min-height: 52px; background: #117A42; color: #fff; font-size: 16.5px; font-weight: 700; border: 0; border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.qf-wa-btn:hover { background: #0D6636; color: #fff; }
+.wa-dialog-skip { justify-self: center; background: none; border: 0; padding: 4px 8px; margin-top: -6px; color: var(--slate); font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
+
 @media (max-width: 900px) {
   /* minmax(0, 1fr), not 1fr: a plain 1fr column grows to fit a wide comparison table and pushes
      the whole article past the edge of a phone screen. The table scrolls sideways in its own box. */
@@ -161,4 +199,11 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
   tbody td:first-child { background: var(--white); min-width: 104px; box-shadow: 1px 0 0 var(--line); }
   tbody tr:nth-child(even) td:first-child { background: #FCFBF8; }
   .site-footer { padding-bottom: 88px; }
+  .quote-box { padding: 18px; }
+  .quote-box .quote-box-title { font-size: 19px; }
+  .quote-box-btn { width: 100%; justify-content: center; }
+  .qf-row { grid-template-columns: minmax(0, 1fr); }
+  .qf-chip span { font-size: 14.5px; padding: 8px 14px; }
+  .wa-dialog { width: 100%; max-height: 92dvh; margin: auto 0 0; border-radius: 18px 18px 0 0; }
+  .wa-dialog-body { padding: 18px 18px calc(14px + env(safe-area-inset-bottom, 0px)); gap: 14px; }
 }

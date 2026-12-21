@@ -6,7 +6,7 @@ export const services = [
     kicker: 'Electrical material supply',
     title: 'Electrical material supplier in Gurgaon & NCR for flats, sites and projects',
     metaTitle: 'Electrical Material Supplier in Gurgaon & NCR | Wires, Switches, MCBs, Lighting | JP Pro Supply',
-    description: 'JP Pro Supply, Sector 52 Gurgaon, supplies Polycab, Havells and Finolex wire, Legrand, Schneider, Anchor and GM Modular switches, MCBs, DBs, LED lighting, fans and conduits across Gurgaon and Delhi NCR. Quoted on the same BOQ as your plumbing and automation material, so one supplier covers the whole flat or site. Trade rates, site delivery.',
+    description: 'JP Pro Supply, Sector 52 Gurgaon, supplies Polycab, Havells and Finolex wire, Legrand, Schneider, Anchor and GM Modular switches, MCBs, DBs, LED lighting, fans and conduits. Based in Gurugram, delivering across India. Quoted on the same BOQ as your plumbing and automation material, so one supplier covers the whole flat or site. Trade rates, site delivery.',
     lede: 'Everything from the meter to the last light point, sourced through authorised brand channels and quoted against your material list at current trade rates. Based in Sector 52, delivering across Gurgaon, Delhi, Noida, Faridabad and Ghaziabad.',
     serviceType: 'Electrical material supply',
     brands: ['Polycab', 'Havells', 'Finolex', 'Legrand', 'Schneider Electric', 'Anchor by Panasonic', 'GM Modular', 'Wipro'],
@@ -34,7 +34,7 @@ export const services = [
 
 1. Send your material list, BOQ or a photo of the electrician's slip on WhatsApp, email or the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote).
 2. We return a brand-wise quote at current trade rates, usually the same or next working day. If a brand or series is unavailable we say so and offer the nearest equivalent, never a silent substitution.
-3. Confirm, and material is dispatched to your flat or site across Gurgaon and NCR with a GST invoice and brand warranty.
+3. Confirm, and material is dispatched to your flat or site anywhere in India with a GST invoice and brand warranty.
 
 ## Why buy from a dealer instead of a retail shop
 
@@ -45,7 +45,7 @@ Retail counters in Gurgaon price per item with a retail margin on each. A dealer
 Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course Road, Golf Course Extension, Sohna Road, Sushant Lok, New Gurugram sectors 76 to 95, Dwarka Expressway, Manesar) plus Delhi, Noida, Greater Noida, Faridabad and Ghaziabad. See the full [service area list](/service-areas/).
 `,
     faqs: [
-      { q: 'Do you sell electrical material in small quantities for a single flat?', a: 'Yes. There is no minimum order. A single 2BHK or 3BHK list is quoted the same way as a site BOQ, brand-wise at trade rates.' },
+      { q: 'Do you sell electrical material in small quantities for a single flat?', a: 'Yes, for orders from ₹50,000. A single 2BHK or 3BHK list is quoted the same way as a site BOQ, brand-wise at trade rates.' },
       { q: 'Which wire brands do you stock in Gurgaon?', a: 'Polycab, Havells and Finolex are stocked as standard in FR and FRLS grades from 0.75 to 6 sq mm. Other brands such as KEI or RR Kabel can be arranged on request for project quantities.' },
       { q: 'Can you match a specific switch series my designer has chosen?', a: 'Yes. Tell us the brand and series, for example Legrand Myrius, Schneider Livia, Anchor Roma Urban or GM Modular Zicono, and we quote that exact series including plates and support frames.' },
       { q: 'Is the material genuine and does it carry warranty?', a: 'All material is sourced through authorised brand distribution channels and supplied with a GST invoice, so the manufacturer warranty applies in full.' },
@@ -58,8 +58,8 @@ Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course
     kicker: 'Plumbing & sanitary supply',
     title: 'Plumbing & sanitary material supplier in Gurgaon & NCR',
     metaTitle: 'Plumbing & Sanitary Material Supplier in Gurgaon & NCR | CPVC, UPVC, Jaquar, Hindware | JP Pro Supply',
-    description: 'CPVC, UPVC and composite pipes and fittings from Astral, Ashirvad and Supreme, CP bath fittings from Jaquar, Kohler and Grohe, sanitaryware from Hindware, Parryware and Cera, tanks, valves and drainage. Quoted on the same BOQ as your electrical material, one supplier for the whole flat or site, delivered across Gurgaon and Delhi NCR by JP Pro Supply.',
-    lede: 'Complete water supply, bathroom and drainage material, from the CPVC inside the wall to the CP fittings and sanitaryware you see every day. Quoted brand-wise against your plumber’s list or project BOQ, delivered across Gurgaon and NCR.',
+    description: 'CPVC, UPVC and composite pipes and fittings from Astral, Ashirvad and Supreme, CP bath fittings from Jaquar, Kohler and Grohe, sanitaryware from Hindware, Parryware and Cera, tanks, valves and drainage. Quoted on the same BOQ as your electrical material, one supplier for the whole flat or site, delivered across India from Gurugram by JP Pro Supply.',
+    lede: 'Complete water supply, bathroom and drainage material, from the CPVC inside the wall to the CP fittings and sanitaryware you see every day. Quoted brand-wise against your plumber’s list or project BOQ, delivered across India from Gurugram.',
     serviceType: 'Plumbing and sanitary material supply',
     brands: ['Jaquar', 'Astral', 'Supreme', 'Ashirvad', 'Hindware', 'Parryware', 'Cera', 'Kohler', 'Grohe'],
     related: ['one-supplier-electrical-plumbing-material-gurgaon', 'cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats', 'bathroom-renovation-plumbing-material-checklist', 'electrical-material-list-3bhk-flat-gurgaon', 'boq-material-supply-contractors-builders-ncr'],
@@ -86,7 +86,7 @@ Sector 52 base, standard dispatch across all of Gurgaon (DLF phases, Golf Course
 
 1. Send the list, BOQ or fitting schedule on WhatsApp, email or the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote). Photos of a plumber's handwritten slip are fine.
 2. We quote brand-wise at trade rates, usually within a day, and flag anything where a series or finish has a long lead time.
-3. On confirmation, material is dispatched to your flat or site across Gurgaon and NCR with a GST invoice.
+3. On confirmation, material is dispatched to your flat or site anywhere in India with a GST invoice.
 
 ## Sequencing matters for plumbing
 
@@ -101,7 +101,7 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
       { q: 'Can you supply Jaquar, Kohler or Grohe fittings in a specific series?', a: 'Yes. Give us the series and finish, for example Jaquar Kubix Prime in chrome or Kohler July, and we quote that exact range including concealed bodies and spares.' },
       { q: 'Do you supply sanitaryware along with pipes and fittings?', a: 'Yes. WCs, concealed cisterns, basins and urinals from Hindware, Parryware, Cera, Jaquar and Kohler are quoted on the same list as the pipes, valves and CP fittings.' },
       { q: 'Can you split delivery between concealed and finishing stages?', a: 'Yes. Most flat and site orders go out in two or three dispatches: pipes, valves and concealed bodies first, CP fittings and sanitaryware at finishing.' },
-      { q: 'Do you deliver plumbing material to Noida, Faridabad or Delhi?', a: 'Yes. Standard dispatch covers all of Gurgaon and NCR including Delhi, Noida, Greater Noida, Faridabad and Ghaziabad.' },
+      { q: 'Do you deliver plumbing material to Noida, Faridabad or Delhi?', a: 'Yes. Our standard local dispatch covers Gurgaon, Delhi, Noida, Greater Noida, Faridabad and Ghaziabad, and we deliver to sites across India from our base in Gurugram.' },
     ],
   },
   {
@@ -110,7 +110,7 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
     kicker: 'Home automation supply',
     title: 'Home automation & smart home material supplier in Gurgaon & NCR',
     metaTitle: 'Home Automation & Smart Home Material Supplier in Gurgaon & NCR | Smart Switches, Locks, VDP | JP Pro Supply',
-    description: 'Smart switches and touch panels, smart door locks, video door phones, motion and door sensors, smart lighting and wireless automation modules for flats and projects in Gurgaon and Delhi NCR. Quoted alongside your electrical list by JP Pro Supply, Sector 52 Gurgaon.',
+    description: 'Smart switches and touch panels, smart door locks, video door phones, motion and door sensors, smart lighting and wireless automation modules for flats and projects, delivered across India. Quoted alongside your electrical list by JP Pro Supply, Sector 52 Gurgaon.',
     lede: 'Smart switches, locks, video door phones, sensors and lighting that work with the wiring you already have. Quoted together with the electrical list so the automation and the conventional material arrive from one supplier, on one invoice.',
     serviceType: 'Home automation material supply',
     brands: ['Legrand', 'Schneider Electric', 'Havells', 'Anchor by Panasonic', 'Wipro', 'GM Modular'],
@@ -138,7 +138,7 @@ Most home automation problems in Gurgaon flats are wiring problems: no neutral a
 
 1. Tell us which rooms and functions you want (lights, fans, AC, curtains, lock, door camera) and whether the flat is new wiring or retrofit, or send the designer's automation schedule.
 2. We propose a kit brand-wise, quote at trade rates, and flag any wiring prerequisites for your electrician.
-3. On confirmation, devices are dispatched with the rest of the electrical material anywhere in Gurgaon and NCR.
+3. On confirmation, devices are dispatched with the rest of the electrical material anywhere in India.
 
 ## Service area
 
@@ -157,7 +157,7 @@ Sector 52 base, delivering across Gurgaon, Delhi, Noida, Greater Noida, Faridaba
     kicker: 'One supplier, one quote',
     title: 'One-stop electrical & plumbing material supply from a single BOQ for contractors and builders in Gurgaon & NCR',
     metaTitle: 'One-Stop Electrical & Plumbing Material Supplier for Contractors & Builders, Gurgaon & NCR | Single BOQ Quote | JP Pro Supply',
-    description: 'Send one BOQ and get electrical, plumbing and home automation material quoted together, brand-wise, with rates held, phase-wise dispatch and one running account, instead of collecting quotes from separate electrical and sanitary suppliers. Contractors, MEP teams and builders across Gurgaon and Delhi NCR. JP Pro Supply.',
+    description: 'Send one BOQ and get electrical, plumbing and home automation material quoted together, brand-wise, with rates held, phase-wise dispatch and one running account, instead of collecting quotes from separate electrical and sanitary suppliers. For contractors, MEP teams and builders. Based in Gurugram, delivering across India.',
     lede: 'For electrical and plumbing contractors, MEP teams and developers who need material priced against the BOQ, dispatched in phases and billed on one account, instead of requoting every order at a retail counter.',
     serviceType: 'Construction material procurement and supply',
     brands: ['Polycab', 'Havells', 'Finolex', 'Legrand', 'Schneider Electric', 'Astral', 'Ashirvad', 'Jaquar', 'Hindware'],

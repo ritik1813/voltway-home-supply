@@ -4,6 +4,7 @@ description: "Where CPVC, UPVC and composite (PPR or multilayer) pipes each belo
 date: 2026-10-19
 updated: 2026-11-15
 category: Plumbing
+compare: CPVC, UPVC and composite pipes
 keywords: cpvc vs upvc, cpvc pipe for hot water, composite pipe vs cpvc, best cpvc brand india, astral vs ashirvad, plumbing pipe for flat gurgaon, ppr pipe
 related: astral-vs-ashirvad-vs-supreme-cpvc-pipes, plumbing-material-supplier-gurgaon, bathroom-renovation-plumbing-material-checklist
 ---
@@ -68,7 +69,7 @@ Fakes are less common than in wire but exist. Genuine pipe carries the brand, si
 
 ## Getting the material quoted
 
-Send the plumber's pipe-and-fittings list with brand and class (SDR 11 or 13.5). A full flat usually comes to a manageable list of pipe lengths, elbows, tees, reducers, unions, brass transition fittings and solvent cement. We quote Astral, Ashirvad and Supreme against your list and dispatch across Gurgaon and NCR. See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) and the [bathroom renovation checklist](/blog/bathroom-renovation-plumbing-material-checklist/).
+Send the plumber's pipe-and-fittings list with brand and class (SDR 11 or 13.5). A full flat usually comes to a manageable list of pipe lengths, elbows, tees, reducers, unions, brass transition fittings and solvent cement. We quote Astral, Ashirvad and Supreme against your list and dispatch across India from Gurugram. See the [plumbing material supply page](/plumbing-material-supplier-gurgaon/) and the [bathroom renovation checklist](/blog/bathroom-renovation-plumbing-material-checklist/).
 
 ## Frequently asked questions
 

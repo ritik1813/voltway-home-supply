@@ -7,10 +7,12 @@ export function TopBar() {
             <span className="dot">●</span>+91 93107 65871
           </a>
           <a href="#quote">
-            <span className="dot">●</span>Serving Gurgaon &amp; NCR
+            <span className="dot">●</span>
+            <span className="tb-long">Based in Gurugram, delivering across India</span>
+            <span className="tb-short">Gurugram · Pan-India delivery</span>
           </a>
         </div>
-        <div className="left">
+        <div className="left tb-extra">
           <a href="#quote">Small Flats to Large Projects</a>
           <a href="#quote">Mon–Sat, 9:30am–7:30pm</a>
         </div>
