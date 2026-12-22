@@ -130,7 +130,6 @@ export function sidebar({ related = [], context }) {
       <li><strong>Genuine brands</strong> with a GST invoice.</li>
       <li><strong>Competitive market prices</strong> on the full list, one GST bill.</li>
     </ul>
-    <a href="/about/">About JP Pro Supply</a>
   </div>
   <div class="card nap">
     <strong>${esc(business.name)}</strong>
@@ -144,7 +143,10 @@ export function sidebar({ related = [], context }) {
 </aside>`;
 }
 
-export function layout({ title, description, path, ogType = 'website', jsonLd = [], body, publishedTime, modifiedTime, ogImage }) {
+// bare: true puts body straight between the header and footer (no <main class="page"><div class="wrap">), for
+// pages built from full-width bands such as /about/; the body then brings its own <main>. head: extra tags for
+// <head> (e.g. a page's own stylesheet). Both default to off, so the other pages' HTML is unchanged.
+export function layout({ title, description, path, ogType = 'website', jsonLd = [], body, publishedTime, modifiedTime, ogImage, bare = false, head = '' }) {
   const url = business.siteUrl + path;
   const image = ogImage || business.ogImage;
   const ld = { '@context': 'https://schema.org', '@graph': jsonLd };
@@ -177,7 +179,7 @@ ${modifiedTime ? `<meta property="article:modified_time" content="${modifiedTime
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/pages.css">
-<script type="application/ld+json">${JSON.stringify(ld)}</script>
+${head ? `${head}\n` : ''}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 ${trackingTags()}
 ${pageScripts()}
 </head>
@@ -185,19 +187,17 @@ ${pageScripts()}
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="${business.siteUrl}/" title="JP Pro Supply home">
-      <img src="/brands/jp-logo.png" alt="JP Pro Supply logo" width="42" height="42">
-      <span><span class="brand-name"><span class="b">JP</span> <span class="o">PRO</span> <span class="b">SUPPLY</span></span><span class="brand-cats">ELECTRICAL | PLUMBING | HOME AUTOMATION</span></span>
+      <img src="/brands/jp-logo.png" alt="JP Pro Supply logo" width="61" height="42">
+      <span class="brand-text"><span class="brand-name"><span class="b">JP</span> <span class="o">PRO</span> <span class="b">SUPPLY</span></span><span class="brand-cats">Electrical <span class="sep">|</span> Plumbing <span class="sep">|</span> Home automation</span></span>
     </a>
     <nav class="site-nav" aria-label="Pages">${nav.map(([h, l]) => `<a href="${h}">${l}</a>`).join('')}</nav>
     <div class="header-cta">
       <a class="btn btn-ghost btn-sm" href="${business.siteUrl}/#quote">Get a Quote</a>
-      <a class="btn btn-wa btn-sm" href="${waLink()}" rel="noopener">${WA_ICON} WhatsApp</a>
+      <a class="btn btn-wa btn-sm" href="${waLink()}" rel="noopener" aria-label="WhatsApp us">${WA_ICON} <span class="wa-label">WhatsApp</span></a>
     </div>
   </div>
 </header>
-<main class="page"><div class="wrap">
-${body}
-</div></main>
+${bare ? body : `<main class="page"><div class="wrap">\n${body}\n</div></main>`}
 <footer class="site-footer">
   <div class="wrap">
     <div class="cols">
@@ -238,7 +238,7 @@ ${body}
     </div>
     <div class="bottom">
       <span>© ${new Date().getFullYear()} ${esc(business.name)}. All rights reserved.</span>
-      <span>GSTIN: ${esc(business.gstin)}</span>
+      <span>GSTIN: ${esc(business.gstin)} · <a href="/privacy-policy/">Privacy policy</a></span>
     </div>
   </div>
 </footer>

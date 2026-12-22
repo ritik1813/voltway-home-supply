@@ -1,6 +1,6 @@
 ---
 title: "Electrical material list for a 3BHK flat in Gurgaon: what you actually need to buy"
-description: "A room-by-room electrical material checklist for a typical 3BHK apartment in Gurgaon or NCR: wire quantities by size, switch and socket counts, MCBs, DB, lighting, fans and conduit, with notes on where owners overspend."
+description: "A room-by-room electrical material checklist for a typical 3BHK apartment in Gurgaon: wire quantities by size, switch and socket counts, MCBs, DB, lighting, fans and conduit, with notes on where owners overspend."
 date: 2026-10-19
 updated: 2026-11-15
 category: Electrical

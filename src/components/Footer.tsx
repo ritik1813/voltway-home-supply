@@ -70,7 +70,7 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 JP Pro Supply. All rights reserved.</span>
-          <span>GSTIN: 06CJAPS4363K1ZX</span>
+          <span>GSTIN: 06CJAPS4363K1ZX · <a href="/privacy-policy/">Privacy policy</a></span>
         </div>
       </div>
     </footer>

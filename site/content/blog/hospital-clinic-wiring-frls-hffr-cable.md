@@ -26,7 +26,7 @@ This guide is for hospital and clinic owners, their electrical consultants and c
 | Common use in a hospital | Not usually specified | Service and plant areas where the specification allows | Patient areas, ICU, OT, corridors and escape routes | Fire alarm, emergency lighting, fire pumps, smoke extract, fire lifts |
 | Price | Lowest | A step above FR | Higher than FRLS | Highest |
 
-How the table was put together: FR and FRLS figures follow the flame-retardant tests that PVC house wire made to IS 694 must pass (oxygen index, temperature index, smoke density, acid gas); halogen-free wire is tested for acid gas and smoke density as well. "Keeps the circuit working" refers to circuit-integrity tests such as IEC 60331, which fire-survival cables are made to pass. Check each claimed property against the maker's datasheet and test certificate for the exact product.
+How the table was put together: FR and FRLS figures follow the tests that PVC house wire made to IS 694 must pass, oxygen index and temperature index for FR, plus smoke density and acid gas for FRLS. Halogen-free wire is made to IS 17048 and is tested for acid gas and smoke density as well. "Keeps the circuit working" refers to circuit-integrity tests such as IEC 60331, which fire-survival cables are made to pass. Check each claimed property against the maker's datasheet and test certificate for the exact product.
 
 ## Why does halogen-free cable matter more in a hospital?
 
@@ -60,7 +60,7 @@ The same thinking applies to a clinic or nursing home on a smaller scale: haloge
 
 Many hospital designs follow IEC 60364-7-710 for medical locations, which adds an isolated supply and extra bonding in the most critical areas.
 
-- **Groups of rooms.** IEC 60364-7-710 sorts medical locations into groups by how the medical equipment touches the patient: group 0 (no applied parts, such as consulting rooms), group 1 (applied parts on or in the body, such as wards) and group 2 (procedures near the heart and life support, such as OTs and ICUs).
+- **Groups of rooms.** IEC 60364-7-710 sorts medical locations into groups by how the medical equipment touches the patient and what a loss of supply would mean: group 0 (no applied parts, such as consulting rooms), group 1 (applied parts on or in the body, where a supply cut is not life-threatening, such as wards) and group 2 (surgery, procedures near the heart and life support, where a supply cut can endanger life, such as OTs and ICUs).
 - **Medical IT system.** In group 2 locations, circuits feeding critical medical equipment are commonly supplied through a medical isolation transformer with an insulation monitoring device. A first earth fault then raises an alarm instead of tripping the supply in the middle of a procedure.
 - **Bonding.** Extra equipotential bonding connects metal parts and earth terminals in the patient area to a local bonding bar.
 - **Standby supply.** OT lights and life-support circuits need a standby or uninterrupted supply as set by the design.
@@ -71,9 +71,9 @@ These are design decisions for the electrical consultant; the material list (iso
 
 Most large Indian wire makers list halogen-free wire, but range names change, so order by the grade printed on the wire and the datasheet, not the box.
 
-- **Polycab** labels its halogen-free wire HFFR. Its Green Wire is heat-resistant and low-smoke (HR FR-LSH), not halogen-free, which is a common mix-up.
+- **Polycab** labels its halogen-free wire HFFR (IS 17048). Its Green Wire is heat-resistant and low-smoke (HR FR-LSH), not halogen-free, which is a common mix-up.
 - **Havells** sells its halogen-free wire as Life Shield (HFFR); Life Guard is its low-smoke FR-LSH wire.
-- **Finolex** labels its house wire by grade, FR and FR-LSH; ask for the datasheet if the specification calls for halogen-free.
+- **Finolex** sells FR and FR-LSH house wire, and in 2024 launched single-core halogen-free (HFFR) cable as FinoGreen; check the sizes and datasheet against the specification.
 
 Fire-survival cable and halogen-free armoured cable are specialist products; not every maker offers every size and core count, so confirm availability early for long-lead items. Our [Polycab vs Havells vs Finolex comparison](/blog/polycab-vs-havells-vs-finolex-house-wire/) covers the wire makers more broadly.
 

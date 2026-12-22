@@ -60,7 +60,7 @@ By planning one consolidated order, standardising makes and ratings, buying genu
 
 - **One planned order instead of petty cash.** Small daily buys from the nearest shop cost more per piece, often come without a proper invoice, and leave no record of what was used where. A monthly or quarterly order against a list fixes all three.
 - **Fewer makes and ratings.** If a building has three makes of MCB and four makes of LED panel, the store must hold spares for each. Standardising on one or two makes per item at the next replacement shrinks the stock and makes spares interchangeable.
-- **Rate agreement for a period.** Agree makes and rates with the supplier for a quarter or six months, reviewed when metal prices move. Wire and cable prices follow copper and aluminium, so they move most.
+- **Agreed makes and rates.** Agree the makes for each line with the supplier, and fixed rates for a period where the supplier will hold them. Wire and cable prices follow copper and aluminium, so they move most and are often quoted at the rate on the day of order.
 - **Genuine material.** Counterfeit MCBs, wire and taps fail early, and some fail unsafely. Our guide to [checking fake vs genuine material](/blog/fake-vs-genuine-electrical-plumbing-material-how-to-check/) lists what to look for on delivery.
 - **Repair, not replace, where the maker sells parts.** A failed LED driver can often be replaced without changing the fitting; a dripping single-lever mixer usually needs a cartridge, not a new mixer; a running cistern usually needs a fill or flush valve kit. Spares must be for the same brand and model.
 
@@ -86,7 +86,7 @@ Usually yes: one list across sites gives better rates, fewer deliveries to manag
 
 - **Combine the lists**, keeping a column for each site so material is delivered and billed against the right building or cost centre.
 - **Deliver site-wise** where each building has its own store.
-- **Meet minimum order values** more easily. JP Pro Supply's orders start from ₹50,000, which a monthly list for one large building or a few smaller ones often reaches.
+- **Meet minimum order values** more easily. JP Pro Supply's orders start from ₹50,000, which a monthly list for one large building, or a combined list for a few smaller ones, can reach.
 - **Keep the GST invoices clean.** If the company is GST-registered and the purchase qualifies, a proper GST invoice lets it claim input tax credit; the company's accountant confirms what qualifies.
 
 Buying the whole list from one supplier also saves the coordination of several vendors; see [one supplier for electrical and plumbing material](/blog/one-supplier-electrical-plumbing-material-gurgaon/).

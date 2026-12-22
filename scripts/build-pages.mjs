@@ -9,7 +9,9 @@ import { business, faqs as homeFaqs } from '../site/data/business.mjs';
 import { services } from '../site/data/services.mjs';
 import { areas, areasIntro } from '../site/data/areas.mjs';
 import { about } from '../site/data/about.mjs';
+import { privacy } from '../site/data/privacy.mjs';
 import { layout, esc, ctaBand, faqBlock, breadcrumbHtml, breadcrumbLd, sidebar, trackingTags, quoteBox } from '../site/templates/layout.mjs';
+import { aboutPage, aboutBody } from '../site/templates/about.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -436,34 +438,53 @@ ${ctaBand('service areas')}`;
 }
 
 // ---------- About ----------
+// The owner's About page design (2026-12-22; it replaced the earlier text page, which was briefly redirected to
+// the home page that day). Full-width bands, so layout() runs bare with the page's own stylesheet; markup and
+// copy in site/templates/about.mjs. site/data/about.mjs still feeds the About facts in llms.txt.
 {
-  const p = '/about/';
+  const p = aboutPage.path;
   const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'About', url: p }];
-  const related = [
-    ...services.map((s) => ({ url: `/${s.slug}/`, title: s.navTitle })),
-    { url: '/service-areas/', title: 'Service areas in Gurgaon & NCR' },
+  // The founder photo (owner's 1000 x 1250 WebP, added 2026-12-22) is shown only while public/about/founder.webp exists.
+  const founderPhoto = fs.existsSync(path.join(root, 'public/about/founder.webp'));
+  const jsonLd = [
+    webPageLd(p, aboutPage.name, aboutPage.description, { '@type': 'AboutPage', mainEntity: orgRef }),
+    breadcrumbLd(crumbs),
+    ...faqLd(aboutPage.faqs, p),
   ];
+  write(p, layout({
+    title: aboutPage.metaTitle,
+    description: aboutPage.description,
+    path: p,
+    jsonLd,
+    body: aboutBody({ founderPhoto }),
+    bare: true,
+    head: '<link rel="stylesheet" href="/static/about.css">',
+  }));
+}
+
+// ---------- Privacy policy (2026-12-22; linked from the footers and the ads landing page) ----------
+{
+  const p = '/privacy-policy/';
+  const crumbs = [{ name: 'Home', url: `${SITE}/` }, { name: 'Privacy policy', url: p }];
   const body = `
 ${breadcrumbHtml(crumbs)}
 <div class="grid">
   <article class="article">
-    <span class="kicker">${esc(about.kicker)}</span>
-    <h1>${esc(about.title)}</h1>
-    <p class="lede">${esc(about.lede)}</p>
-    ${marked.parse(about.body)}
-    <h2>JP Pro Supply at a glance</h2>
-    <table><tbody>${about.facts.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
-    ${faqBlock(about.faqs)}
-    ${ctaBand('JP Pro Supply')}
+    <h1>${esc(privacy.title)}</h1>
+    <p class="meta">Last updated ${privacy.updated}</p>
+    ${marked.parse(privacy.body)}
   </article>
-  ${sidebar({ related, context: 'JP Pro Supply' })}
+  ${sidebar({ related: [{ url: '/', title: 'JP Pro Supply home page' }], context: 'JP Pro Supply' })}
 </div>`;
-  const jsonLd = [
-    webPageLd(p, about.title, about.description, { '@type': 'AboutPage', mainEntity: orgRef }),
-    breadcrumbLd(crumbs),
-    ...faqLd(about.faqs, p),
-  ];
-  write(p, layout({ title: about.metaTitle, description: about.description, path: p, jsonLd, body }));
+  write(p, layout({ title: privacy.metaTitle, description: privacy.description, path: p, jsonLd: [webPageLd(p, privacy.title, privacy.description), breadcrumbLd(crumbs)], body }));
+}
+
+// ---------- Google Ads landing page (2026-12-22) ----------
+// The owner's design, kept as one self-contained HTML file. noindex, not in the sitemap: it is only for ad traffic.
+{
+  const tpl = fs.readFileSync(path.join(root, 'site/templates/project-quote.html'), 'utf8');
+  if (!tpl.includes('<!--TRACKING-->') || !tpl.includes('__LEAD_URL__')) throw new Error('project-quote.html: placeholders missing');
+  write('/project-quote/', tpl.replace('<!--TRACKING-->', trackingTags()).replace('__LEAD_URL__', business.leadSheetUrl || ''));
 }
 
 // ---------- sitemap.xml ----------
@@ -471,6 +492,7 @@ ${breadcrumbHtml(crumbs)}
   const urls = [
     { loc: '/', priority: '1.0', changefreq: 'weekly', lastmod: TODAY },
     { loc: '/about/', priority: '0.8', changefreq: 'monthly', lastmod: TODAY },
+    { loc: '/privacy-policy/', priority: '0.3', changefreq: 'yearly', lastmod: privacy.updated },
     ...services.map((s) => ({ loc: `/${s.slug}/`, priority: '0.9', changefreq: 'monthly', lastmod: TODAY })),
     { loc: '/service-areas/', priority: '0.7', changefreq: 'monthly', lastmod: TODAY },
     ...areas.map((a) => ({ loc: `/service-areas/${a.slug}/`, priority: '0.7', changefreq: 'monthly', lastmod: TODAY })),
@@ -514,7 +536,7 @@ ${about.faqs.map((f) => `- Q: ${f.q}\n  A: ${f.a}`).join('\n')}
 
 ## Main site
 - [Home](${SITE}/): overview, product categories, supply models, quote form
-- [About ${business.name}](${SITE}/about/): who we are, distributor network, brands, how we work
+- [About ${business.name}](${SITE}/about/): who we are, how orders run, vendor details
 - [Products](${SITE}/#products): electrical, plumbing & sanitary, home automation item lists
 - [FAQ](${SITE}/#faq)
 
@@ -534,4 +556,4 @@ ${homeFaqs.map((f) => `- Q: ${f.q}\n  A: ${f.a}`).join('\n')}
   fs.writeFileSync(path.join(dist, 'llms.txt'), txt);
 }
 
-console.log(`pages: ${posts.length} blog posts, ${services.length} service pages, ${areas.length} area pages, blog index, areas index, sitemap.xml, llms.txt`);
+console.log(`pages: ${posts.length} blog posts, ${services.length} service pages, ${areas.length} area pages, blog index, areas index, about, sitemap.xml, llms.txt`);

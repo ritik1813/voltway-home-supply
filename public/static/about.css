@@ -1,0 +1,145 @@
+/* About page (/about/, 2026-12-22), from the owner's design "JP Pro Supply about page final.html".
+   Linked only from that page (site/templates/about.mjs). Every rule sits under .ab, the page's <main>, so
+   nothing here reaches the site header or footer; the class names differ from pages.css (.btn, .logo, .faq,
+   .card...) so its rules do not reach in either. Fonts: Inter and Space Grotesk from the @font-face rules
+   in pages.css. Content width matches the site header and footer (1060 px inside 20 px gutters). */
+.ab { display: block; font-family: Inter, system-ui, sans-serif; color: #141C24; background: #fff; font-size: 17px; line-height: 1.55; }
+.ab h1, .ab h2, .ab h3 { font-family: 'Space Grotesk', Inter, sans-serif; letter-spacing: -.02em; line-height: inherit; margin: 0; color: inherit; }
+.ab h2 { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; }
+.ab p { margin: 0; }
+.ab .w { max-width: 1060px; margin: 0 auto; }
+.ab .s { padding: 80px 20px; }
+.ab .s.pa { background: #F8F6F0; overflow: hidden; }
+.ab .s.sa { background: #F3EEE4; }
+.ab .s.dk { background: #0B1B2B; color: #fff; }
+.ab .s.cu { background: #C8772E; color: #0B1B2B; }
+.ab a:focus-visible, .ab summary:focus-visible { outline: 3px solid #E8954A; outline-offset: 2px; }
+.ab .abtn { font: inherit; font-weight: 700; border: 0; border-radius: 10px; padding: 14px 24px; min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; cursor: pointer; text-align: center; }
+
+/* Hero */
+.ab .ah { position: relative; overflow: hidden; background: #0B1B2B; color: #fff; }
+.ab .ah > img { position: absolute; right: 0; top: 0; width: 72%; height: 100%; max-width: none; object-fit: cover; object-position: 60% 50%; }
+.ab .ah .shade { position: absolute; inset: 0; background: linear-gradient(90deg, #0B1B2B 28%, rgba(11,27,43,.86) 48%, rgba(11,27,43,.22) 100%); }
+.ab .ah .in { position: relative; padding: 104px 20px 96px; }
+.ab .ah h1 { font-size: clamp(40px, 5.6vw, 80px); line-height: 1.02; max-width: 760px; }
+.ab .ah .in p { font-size: 21px; line-height: 1.5; color: #E3E9EF; max-width: 560px; margin-top: 24px; }
+
+/* Four facts */
+.ab .fx { position: relative; background: #08141F; padding: 0 20px; }
+.ab .fx .w { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ab .fx .w > div { padding: 26px 24px 26px 0; color: #AEBBC8; font-size: 16px; }
+.ab .fx b { display: block; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 32px; line-height: 1.1; color: #fff; letter-spacing: -.02em; margin-bottom: 4px; }
+
+/* Founder (.solo: no photo yet, one column) */
+.ab .fo { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 72px; align-items: center; }
+.ab .fo.solo { grid-template-columns: minmax(0, 1fr); }
+.ab .ph { display: block; aspect-ratio: 4 / 5; width: 100%; height: auto; object-fit: cover; border-radius: 16px; background: #E4E0D6; }
+.ab .fo .q { font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.14; letter-spacing: -.02em; color: #0B1B2B; }
+.ab .fo.solo .q { max-width: 860px; }
+.ab .fo .t { font-size: 19px; line-height: 1.6; color: #2A3440; max-width: 640px; margin-top: 22px; }
+.ab .by { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 32px; }
+.ab .by b { display: block; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 22px; }
+.ab .by span { color: #546576; }
+.ab .by .abtn { border: 1.5px solid #C3CAD2; color: #0B1B2B; background: transparent; }
+.ab .by .abtn:hover { border-color: #C8772E; color: #0B1B2B; }
+
+/* How your order runs */
+.ab .run { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; margin-top: 44px; }
+.ab .run::before { content: ""; position: absolute; left: 0; right: calc((100% - 108px) / 4 - 12px); top: 10px; height: 4px; border-radius: 2px; background: #C8772E; }
+.ab .run > div { position: relative; padding-top: 44px; }
+.ab .run > div::before { content: ""; position: absolute; left: 0; top: 0; width: 24px; height: 24px; border-radius: 50%; border: 6px solid #C8772E; background: #F8F6F0; }
+.ab .run > div:last-child::before { background: #C8772E; }
+.ab .run h3 { font-size: 23px; line-height: 1.2; }
+.ab .run p { color: #546576; margin-top: 8px; }
+
+/* What we supply */
+.ab .tri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+.ab .tri a { position: relative; display: block; height: 420px; border-radius: 16px; overflow: hidden; background: #1C3044; color: #fff; text-decoration: none; }
+.ab .tri img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .4s; }
+.ab .tri a:hover img { transform: scale(1.03); }
+.ab .tri .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 88px 24px 24px; background: linear-gradient(180deg, rgba(8,20,31,0), rgba(8,20,31,.94) 52%); }
+.ab .tri b { display: block; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 26px; line-height: 1.2; margin-bottom: 6px; }
+.ab .tri .cap span { display: block; color: #D3DCE5; }
+.ab .names { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center; justify-content: space-between; margin-top: 40px; }
+.ab .names img { flex: none; display: block; width: auto; height: 40px; max-width: 130px; object-fit: contain; }
+
+/* Who we supply */
+.ab .wh { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 72px; margin-top: 28px; }
+.ab .wh > div { border-top: 1px solid #D9D3C6; padding: 20px 0 22px; }
+.ab .wh h3 { font-size: 22px; line-height: 1.3; }
+.ab .wh p { color: #546576; margin-top: 4px; }
+
+/* Details for your accounts team */
+.ab .ac { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 72px; }
+.ab .ac > div > p { color: #AEBBC8; margin-top: 16px; max-width: 380px; }
+.ab .ac dl { margin: 0; }
+.ab .ac dl > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 24px; padding: 15px 0; border-top: 1px solid #2A4058; }
+.ab .ac dl > div:last-child { border-bottom: 1px solid #2A4058; }
+.ab .ac dt { color: #AEBBC8; }
+.ab .ac dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.ab .ac a { color: #fff; }
+.ab .ac a:hover { color: #E8954A; }
+
+/* Good to know */
+.ab .gk { max-width: 860px; margin: 0 auto; }
+.ab .gk h2 { margin-bottom: 28px; }
+.ab .gk details { border-top: 1px solid #D9D3C6; }
+.ab .gk details:last-child { border-bottom: 1px solid #D9D3C6; }
+.ab .gk summary { font-weight: 600; font-size: 18px; padding: 18px 0; cursor: pointer; }
+.ab .gk details p { padding: 0 0 20px; color: #2A3440; max-width: 680px; }
+
+/* Copper closing band */
+.ab .end { display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between; }
+.ab .end h2 { max-width: 600px; }
+.ab .end .acts { display: flex; flex-wrap: wrap; gap: 12px; }
+.ab .end .dark { background: #0B1B2B; color: #fff; }
+.ab .end .dark:hover { background: #1C3044; color: #fff; }
+.ab .end .line { border: 1.5px solid #0B1B2B; color: #0B1B2B; }
+.ab .end .line:hover { background: rgba(11,27,43,.08); color: #0B1B2B; }
+/* The copper band meets the footer, as in the design (pages.css gives the footer a 60 px top margin). */
+.ab + .site-footer { margin-top: 0; }
+
+@media (max-width: 960px) {
+  .ab .fo, .ab .ac { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .ab .ph { max-width: 400px; }
+  .ab .run, .ab .fx .w { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ab .run::before { display: none; }
+  .ab .tri a { height: 340px; }
+  /* Eight logos in two even rows of four instead of a ragged wrap. */
+  .ab .names { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; justify-items: center; }
+  .ab .names img { max-width: min(130px, 100%); }
+}
+@media (max-width: 700px) {
+  .ab .s { padding-block: 52px; }
+  .ab .ah > img { width: 100%; object-position: 50% 50%; }
+  .ab .ah .shade { background: linear-gradient(180deg, rgba(11,27,43,.9), rgba(11,27,43,.66)); }
+  .ab .ah .in { padding-block: 56px 60px; }
+  .ab .ah .in p { font-size: 18px; margin-top: 16px; }
+  .ab .fx .w > div { padding: 16px 12px 16px 0; font-size: 15px; }
+  .ab .fx b { font-size: 25px; }
+  .ab .fo .t { font-size: 17px; margin-top: 16px; }
+  .ab .ph { max-width: none; aspect-ratio: 1 / 1; }
+  .ab .by { margin-top: 24px; }
+  .ab .by .abtn { width: 100%; }
+  .ab .run { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 28px; }
+  .ab .run > div { padding: 0 0 28px 44px; }
+  .ab .run > div:last-child { padding-bottom: 0; }
+  .ab .run > div::after { content: ""; position: absolute; left: 10px; top: 24px; bottom: 0; width: 4px; background: #C8772E; }
+  .ab .run > div:last-child::after { display: none; }
+  .ab .run h3 { font-size: 21px; }
+  .ab .run p { margin-top: 4px; }
+  .ab .tri { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 24px; }
+  .ab .tri a { height: 240px; }
+  .ab .tri b { font-size: 23px; }
+  .ab .tri .cap { padding: 64px 18px 18px; font-size: 15px; }
+  .ab .names { gap: 22px 12px; margin-top: 28px; }
+  .ab .names img { height: 32px; }
+  .ab .wh { grid-template-columns: minmax(0, 1fr); }
+  .ab .wh > div { padding: 16px 0; }
+  .ab .wh h3 { font-size: 20px; }
+  .ab .ac dl > div { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 12px 0; }
+  .ab .end .acts, .ab .end .abtn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ab .tri img { transition: none; }
+}

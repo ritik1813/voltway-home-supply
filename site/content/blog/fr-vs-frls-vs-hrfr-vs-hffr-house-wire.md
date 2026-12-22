@@ -62,7 +62,7 @@ Brand names for grades confuse buyers more than anything else, because the name 
 
 - **Polycab:** Green Wire is a heat-resistant, low-smoke, lead-free wire (printed HR FR-LSH LF). It is not a halogen-free wire, although many buyers assume so from the name. Polycab's halogen-free wire is labelled HFFR.
 - **Havells:** Life Line Plus is the heat-resistant HRFR wire, Life Guard is the low-smoke FR-LSH wire and Life Shield is the halogen-free HFFR wire.
-- **Finolex:** labels its house wire by grade, FR and FR-LSH.
+- **Finolex:** sells FR and FR-LSH house wire, and since 2024 a halogen-free (HFFR) range called FinoGreen; check its datasheet against your specification.
 
 Range names change, so read the grade printed on the wire rather than trusting the box design. We compare the three brands themselves in [Polycab vs Havells vs Finolex](/blog/polycab-vs-havells-vs-finolex-house-wire/).
 

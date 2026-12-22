@@ -84,7 +84,7 @@
     var p = {};
     for (var k in data || {}) p[k] = data[k];
     p.page = location.pathname;
-    p.source = src.code;
+    p.lead_source = src.code;   // not "source": GA4 reads that name as the session's traffic source
     p.source_detail = src.detail;
     p.first_source = first.code;
     log.push([name, p]);

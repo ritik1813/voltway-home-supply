@@ -22,9 +22,10 @@ This guide is for builders and developers pricing an independent-floor building,
 | 2.5 sq mm wire (16A sockets: geysers, kitchen, washing machine) | 4 coils | 16 coils |
 | 4 sq mm wire (AC circuits) | 3 coils | 12 coils |
 | PVC conduit, 20 and 25 mm, with bends and junction boxes | 250 to 300 m | 1,000 to 1,200 m |
-| Modular switches (incl. two-way and bell push) | 60 to 75 | 240 to 300 |
-| 6A sockets | 25 | 100 |
-| 16A sockets | 13 | 52 |
+| Modular switches for lights, fans and exhaust (incl. two-way and bell push) | 60 to 75 | 240 to 300 |
+| Fan regulators (none for remote-controlled BLDC fans) | 5 | 20 |
+| 6A sockets, each with its own 6A switch | 25 | 100 |
+| 16A sockets, each with its own 16A switch | 13 | 52 |
 | USB sockets | 4 | 16 |
 | TV and data outlets | 6 | 24 |
 | Modular boxes with plates | 30 to 35 | 120 to 140 |
@@ -54,7 +55,7 @@ This guide is for builders and developers pricing an independent-floor building,
 | Underground tank pump, with standby | | 1 + 1, as per the plumbing design |
 | Earth pits and earthing material | | As per the earthing design (IS 3043) |
 
-How the figures were worked out: about 90 light, fan and 6A socket points per floor at about 12 m of wire each (a route of roughly 4 m times three conductors), 8 non-AC 16A points at a 12 m route each, and 5 AC points at a 15 m route each, plus 10% wastage; wire comes in 90 m coils. Plumbing uses 20 to 30 m of CPVC and 6 to 10 m of SWR per bathroom. Sub-main lengths assume meters on the ground floor and about 10, 14, 17 and 20 m runs to the four floors.
+How the figures were worked out: about 90 light, fan and 6A socket points per floor at about 12 m of wire each (a route of roughly 4 m times three conductors), 8 non-AC 16A points at a 12 m route each and 5 AC points at a 15 m route each, again times three conductors, plus 10% wastage; wire comes in 90 m coils. Plumbing uses 20 to 30 m of CPVC and 6 to 10 m of SWR per bathroom. Sub-main lengths assume meters on the ground floor and about 10, 14, 17 and 20 m runs to the four floors.
 
 ## How many electrical points does each floor have?
 
@@ -86,7 +87,7 @@ With 4 USB sockets and 6 TV and data outlets the floor comes to about 110 points
 
 Four toilets' worth of CPVC, valves, concealed bodies, sanitaryware and CP fittings, plus kitchen and utility points and a line from the floor's own overhead tank.
 
-- **Supply.** In many builder floors each floor has its own overhead tank, so each owner's water is separate. At about 135 litres per person per day (the domestic figure commonly used from the National Building Code) a family of five uses about 675 litres a day, so a 1,000 to 1,500 litre tank holds roughly one and a half to two days.
+- **Supply.** In many builder floors each floor has its own overhead tank, so each owner's water is separate. The National Building Code's planning figure for homes in large cities is 150 to 200 litres per person per day, so a family of five uses about 750 to 1,000 litres a day and a 1,000 to 1,500 litre tank holds roughly one to two days.
 - **Pipes.** CPVC (IS 15778) for hot and cold inside the floor; the run down from the roof tank is longest for the ground floor. Choose SDR class with the plumber; see [CPVC vs uPVC vs composite pipes](/blog/cpvc-vs-upvc-vs-composite-pipes-gurgaon-flats/).
 - **Drainage.** SWR pipes (110 mm for WCs, 75 mm for floor traps, 50 mm for basins) into vertical stacks that run the full height of the building. The number of stacks depends on where the bathrooms sit; stacking bathrooms above each other keeps it low.
 - **Bathroom by bathroom.** The full list for one bathroom, concealed work to accessories, is in our [bathroom plumbing material checklist](/blog/bathroom-renovation-plumbing-material-checklist/).
@@ -101,7 +102,7 @@ The fittings are the same; the sub-main length, water pressure and a few extras 
 | First and second | Middle lengths; the usual BOQ |
 | Third (top) | Longest sub-main; little pressure from a roof tank just above, so a pressure pump is often added for showers; terrace lights and points; heat under the roof |
 
-If the ground floor is stilt parking (stilt plus four), add a fifth dwelling floor to the "per floor" column and move the ground-floor items to common areas: parking lights, the pump room, meter room and lift lobby.
+If the ground floor is stilt parking with four dwelling floors above (stilt plus four), the four-floor column still holds, but the top floor is one level higher, so the sub-main runs are longer. Move the ground-floor items to common areas: parking lights, the pump room, meter room and lift lobby.
 
 ## When should each part of the BOQ be delivered?
 

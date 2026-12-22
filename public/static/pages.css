@@ -58,12 +58,15 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 /* Header */
 .site-header { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
-.logo img { width: 42px; height: 42px; border-radius: 10px; }
-.logo .brand-name { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 18px; letter-spacing: .3px; line-height: 1.1; display: block; }
+/* Logo and name as on the main site's header (2026-12-22): the logo keeps its 371 x 256 shape. */
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--navy); min-width: 0; }
+.logo img { height: 42px; width: auto; flex: none; display: block; }
+.logo .brand-text { display: flex; flex-direction: column; line-height: 1; min-width: 0; }
+.logo .brand-name { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-style: italic; font-size: 20px; letter-spacing: -.01em; text-transform: uppercase; white-space: nowrap; display: block; }
 .logo .brand-name .o { color: var(--brand-orange); }
 .logo .brand-name .b { color: var(--brand-blue); }
-.logo .brand-cats { display: block; font-size: 10px; letter-spacing: 1.8px; color: var(--slate); }
+.logo .brand-cats { display: block; font-family: "Inter", sans-serif; font-weight: 700; font-size: 7.5px; letter-spacing: .06em; color: var(--brand-blue); text-transform: uppercase; white-space: nowrap; margin-top: 4px; }
+.logo .brand-cats .sep { color: var(--brand-orange); margin: 0 2px; }
 .site-nav { display: flex; gap: 18px; font-size: 14.5px; font-weight: 500; }
 .site-nav a { color: var(--navy); text-decoration: none; white-space: nowrap; }
 .site-nav a:hover { color: var(--brand-orange); }
@@ -188,7 +191,10 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
   body { font-size: 16px; }
   .header-cta .btn-ghost { display: none; }
   .site-footer .cols { grid-template-columns: 1fr; }
-  .logo .brand-cats { display: none; }
+  .logo { gap: 9px; }
+  .logo img { height: 36px; }
+  .logo .brand-name { font-size: 17px; }
+  .logo .brand-cats { font-size: 6.5px; }
   .float-wa { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 54px; height: 54px; }
   /* Comparison tables on phones: smaller text, columns wide enough to read, and the row label stays
      pinned on the left while the reader swipes across the brands. */
@@ -212,3 +218,10 @@ code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.9em;
 .table-download { margin: -6px 0 0; font-size: 15px; }
 .table-download a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 .table-download a::before { content: ''; width: 16px; height: 16px; flex: none; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M5 21h14'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M7 10l5 5 5-5M5 21h14'/%3E%3C/svg%3E") center / contain no-repeat; }
+
+/* Small phones (2026-12-22): the header WhatsApp button shows just the icon so the full
+   logo, name and "Electrical | Plumbing | Home automation" line fit beside it. */
+@media (max-width: 480px) {
+  .header-cta .btn-wa { width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 50%; }
+  .header-cta .btn-wa .wa-label { display: none; }
+}

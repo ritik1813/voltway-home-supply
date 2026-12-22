@@ -195,7 +195,7 @@ Residential towers and group housing, builder floors and villas, apartment renov
 Send the BOQ on WhatsApp or through the [quote form on jpprosupply.com](https://www.jpprosupply.com/#quote). A first quote usually comes back within one working day.
 `,
     faqs: [
-      { q: 'Do you give credit terms to contractors?', a: 'Terms depend on order size and history. New accounts usually start on advance or delivery payment and move to agreed terms after the first few phases. Discuss it at the quoting stage.' },
+      { q: 'Do you give credit terms to contractors?', a: 'No. We work on 100% advance payment for every order. Paying in full confirms the order and locks the quoted rates, and phase-wise deliveries are paid phase by phase.' },
       { q: 'How long do you hold quoted rates?', a: 'Quotes are valid for a stated period, typically 7 days for wire and cable because copper moves, and longer for switchgear, fittings and sanitaryware. Once an order or phase is confirmed, rates are held for that order.' },
       { q: 'Can you supply to a site outside Gurgaon?', a: 'Yes. Standard dispatch covers all of Delhi NCR. For projects further out we ship select material by transport; confirm the site location when sending the BOQ.' },
       { q: 'What formats do you accept for a BOQ?', a: 'Excel, PDF, Word, a photo of a handwritten list, or a WhatsApp message. Line items with brand, size and quantity get the fastest turnaround.' },

@@ -76,7 +76,7 @@ Worked example, using six 4-core × 120 sq mm aluminium XLPE strip-armoured cabl
 - **Control and instrument cables** can be laid in more than one layer. The project specification sets the fill limit, commonly 40 to 50 percent of the tray's cross-section.
 - **Spare width.** Many specifications ask for 20 to 25 percent spare for future cables.
 
-The size of the cable itself comes from the load; see [factory armoured cable size, panels and cable trays](/blog/factory-armoured-cable-size-panels-cable-trays/).
+The size of the cable itself comes from the load; see [factory armoured cable size, panels and cable trays](/blog/factory-armoured-cable-size-panels-cable-trays/). For trays alongside lighting and DBs in a shed, see the [warehouse lighting and power list](/blog/warehouse-lighting-power-material-list/).
 
 ## How much load can the tray carry, and how far apart are supports?
 
@@ -126,7 +126,7 @@ On separate trays, or in one tray with a full-length separator, with the higher-
 
 - Keep power, control and data or instrumentation cables apart to reduce interference and to make faults easier to trace.
 - Where trays are stacked, the common practice is the highest voltage on top, then low-voltage power, then control, then instrumentation. The specification gives the spacing between tiers.
-- **Earthing.** Bond every tray section and fitting so the run is continuous to earth, and run the earth conductor the earthing design asks for (IS 3043). Most specifications do not accept the tray itself as the protective conductor.
+- **Earthing.** Bond every tray section and fitting so the run is continuous to earth, and run the earth conductor the earthing design asks for (IS 3043). Many specifications do not accept the tray itself as the protective conductor.
 
 ## Getting a quote
 
