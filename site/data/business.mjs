@@ -16,8 +16,8 @@ export const business = {
   // ga4Id looks like 'G-XXXXXXXXXX' (Google Analytics 4); clarityId is the short Microsoft Clarity project ID.
   analytics: { ga4Id: 'G-JYFCJ15VR8', clarityId: 'zpcxypkvu4' },
   // Google Apps Script web app that saves /project-quote/ leads to a Google Sheet (scripts/lead-sheet.gs).
-  // Empty until the owner deploys it; leads then only reach WhatsApp.
-  leadSheetUrl: '',
+  // Deployed 2026-12-22 from the sheet "JP Pro Supply - Ads landing page leads" (Apps Script project "JP Pro Supply lead sheet", runs as the owner).
+  leadSheetUrl: 'https://script.google.com/macros/s/AKfycbyt2c-suiO2ZBk7uFmtLIfgzQxok9-45D9_ElexL2bmLw2o5o6gTyDlM8FeotOqcLYu/exec',
   address: {
     streetAddress: 'Sector 52',
     addressLocality: 'Gurugram',
