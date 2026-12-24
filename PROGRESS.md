@@ -271,3 +271,9 @@ Entry format:
 - **Files:** 5 new posts in `site/content/blog/`, `site/content/BLOG-PLAN.md` (Status), `PROGRESS.md`
 - **Why:** Owner's schedule: 5 articles a day until the 18 in the plan are live.
 - **Status:** pushed to `main` 2026-12-23 (Vercel deploys). `npm run build` and `npm run lint` pass; each new page has one H1, the answer box, the table, the CSV link and file (rows checked), two quote boxes and FAQPage markup. Next: #16–18 on 24 Dec.
+
+## 2026-12-24 — Blog: articles #16–18, completing the 18-article plan
+- **What:** Written and published by the scheduled cloud task (`trig_01FJcuKceVSH3evJ7Ljts3wh`): `how-to-read-price-mep-boq` (annotated sample of electrical and plumbing BOQ lines with what to check, the six parts of a BOQ, items BOQs often miss, supply only vs SITC, pricing and phasing, a template), `out-of-state-material-delivery-gst-e-way-bill` (step-by-step order flow, IGST vs CGST + SGST, e-way bill parts and validity, invoice checklist, input tax credit hedged to the buyer's CA, freight and site receipt checks), `showroom-retail-fit-out-lighting-electrical-list` (checklist and sample BOQ for a 2,000 sq ft showroom: downlights by the lumen method, track spots, circuits, DBs, MCBs and wire with the working shown). Only three rows were left, so three articles today; all 18 are now live.
+- **Files:** 3 new posts in `site/content/blog/`, `site/content/BLOG-PLAN.md` (Status), `PROGRESS.md`
+- **Why:** Owner's schedule: 5 articles a day until the 18 in the plan are live.
+- **Status:** pushed to `main` 2026-12-24 (Vercel deploys). `npm run build` and `npm run lint` pass; each new page has one H1, the answer box, the table, the CSV link and file (rows checked), the quote boxes and FAQPage markup. Next: the daily task has nothing left to write; the owner may want to disable it.

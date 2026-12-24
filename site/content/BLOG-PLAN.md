@@ -29,9 +29,9 @@ This file is not a blog post: the builder only reads `site/content/blog/*.md`.
 | 13 | polycab-vs-havells-vs-kei-armoured-cable | Polycab vs Havells vs KEI armoured cable for projects | Electrical contractors | Which armoured cable brand is best for projects? | Brand comparison table | 2026-12-23 |
 | 14 | cpvc-vs-upvc-vs-ppr-pipes-hotels-high-rise | CPVC vs uPVC vs PPR pipes for hotels and high-rises | Plumbing contractors, builders | Which pipe for hot water and high-rise? | Pipe comparison table | 2026-12-23 |
 | 15 | mcb-rccb-mccb-sizing-commercial-buildings | MCB, RCCB and MCCB sizing for commercial buildings | Electrical contractors, consultants | How to size switchgear for a commercial load? | Sizing table | 2026-12-23 |
-| 16 | how-to-read-price-mep-boq | How to read and price an MEP BOQ without site delays | Contractors, project managers | What should an MEP BOQ include? | Annotated sample BOQ plus template | planned |
-| 17 | out-of-state-material-delivery-gst-e-way-bill | Buying material from another state: GST and e-way bills | Buyers outside Haryana | How does out-of-state bulk delivery work? | Step-by-step order flow | planned |
-| 18 | showroom-retail-fit-out-lighting-electrical-list | Showroom and retail fit-out: lighting and electrical list | Retail fit-out contractors | What lighting and power does a showroom need? | Checklist plus sample BOQ | planned |
+| 16 | how-to-read-price-mep-boq | How to read and price an MEP BOQ without site delays | Contractors, project managers | What should an MEP BOQ include? | Annotated sample BOQ plus template | 2026-12-24 |
+| 17 | out-of-state-material-delivery-gst-e-way-bill | Buying material from another state: GST and e-way bills | Buyers outside Haryana | How does out-of-state bulk delivery work? | Step-by-step order flow | 2026-12-24 |
+| 18 | showroom-retail-fit-out-lighting-electrical-list | Showroom and retail fit-out: lighting and electrical list | Retail fit-out contractors | What lighting and power does a showroom need? | Checklist plus sample BOQ | 2026-12-24 |
 
 ## How every article is built
 
